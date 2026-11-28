@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { locales } from "@/lib/i18n";
+import { isLocale, localePath, locales } from "@/lib/i18n";
 const blockedCountries = new Set(["CN", "IN"]);
 function secure(response: NextResponse) {
   response.headers.set("X-Content-Type-Options", "nosniff");
@@ -14,25 +14,44 @@ function secure(response: NextResponse) {
 function blockedResponse() {
   return secure(new NextResponse("<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex\"><title>Access unavailable</title></head><body><main><h1>Access unavailable</h1><p>This website is not available in your region.</p></main></body></html>", { status: 403, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex" } }));
 }
-export function proxy(request: NextRequest) {
+function redirectPath(request: NextRequest, pathname: string, canonicalHost = false) {
+  const destination = request.nextUrl.clone();
+  destination.pathname = pathname;
+  if (canonicalHost) {
+    destination.hostname = "bzmagnet.com";
+    destination.port = "";
+  }
+  return secure(NextResponse.redirect(destination, 308));
+}
+
+async function historicalCatalogPath(pathname: string) {
+  const match = pathname.match(/^\/([^/]+)\/products\/(?:(category)\/)?([^/]+)$/);
+  if (!match) return;
+  const [, locale, categoryPrefix, slug] = match;
+  if (!isLocale(locale)) return;
+  const { findProductByLegacySlug, legacyCategoryPathForSlug, productCategorySlugs, productPathFor } = await import("@/lib/product-model");
+  if (!categoryPrefix && Object.values(productCategorySlugs).includes(slug)) return;
+  const category = legacyCategoryPathForSlug(slug);
+  if (typeof category === "string") return localePath(locale, `products/${category}`);
+  const product = findProductByLegacySlug(locale, slug);
+  if (product) return productPathFor(locale, product);
+}
+
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  // Keep the public hostname as a single, strong canonical signal. Preview and
-  // Vercel deployment hosts intentionally bypass this condition.
   const requestHost = request.headers.get("host")?.split(":")[0].toLowerCase();
   const oldContact = pathname.match(/^\/(?:(en|es|pt|ar|ru)\/)?contact\/?$/);
+  const contactPath = oldContact ? `/${oldContact[1] || "en"}/about-contact` : undefined;
+  const oldAbout = pathname.match(/^\/(en|es|pt|ar|ru|fr)\/about$/);
+  const aboutPath = oldAbout ? `/${oldAbout[1] === "fr" ? "en" : oldAbout[1]}/about-contact` : undefined;
+
+  // Resolve known aliases before redirecting from www so each goes straight
+  // to its current page without losing enquiry or campaign parameters.
   if (request.nextUrl.hostname === "www.bzmagnet.com" || requestHost === "www.bzmagnet.com") {
-    const canonical = request.nextUrl.clone();
-    canonical.hostname = "bzmagnet.com";
-    canonical.port = "";
-    if (oldContact) canonical.pathname = `/${oldContact[1] || "en"}/about-contact`;
-    return secure(NextResponse.redirect(canonical, 308));
+    const target = contactPath ?? aboutPath ?? (pathname === "/" ? "/en" : await historicalCatalogPath(pathname) ?? pathname);
+    return redirectPath(request, target, true);
   }
-  // Historical contact URLs should reach their indexable canonical page in one hop.
-  if (oldContact) {
-    const canonical = request.nextUrl.clone();
-    canonical.pathname = `/${oldContact[1] || "en"}/about-contact`;
-    return secure(NextResponse.redirect(canonical, 308));
-  }
+  if (contactPath) return redirectPath(request, contactPath);
   // A small number of legacy crawls accidentally treated the old hostname as
   // a pathname. Repair that malformed form once instead of creating a 404.
   const embeddedHost = pathname.match(/^\/(?:www\.)?bzmagnet\.com(\/.*)?$/i);
@@ -43,7 +62,7 @@ export function proxy(request: NextRequest) {
   }
   // French was retired before the current five-language site was published.
   // The former About page has one clear, equivalent English destination.
-  if (pathname === "/fr/about") return secure(NextResponse.redirect(new URL("/en/about-contact", request.url), 308));
+  if (pathname === "/fr/about" && aboutPath) return redirectPath(request, aboutPath);
   // These routes authenticate in their own server handlers. All public routes remain geo-blocked.
   const protectedAdminAccess = pathname === "/admin/login" || pathname === "/admin/bzmagnet" || pathname.startsWith("/admin/bzmagnet/");
   const protectedSync = pathname === "/api/admin/search-console/sync" || pathname === "/api/admin/search-console/inspect";
@@ -52,7 +71,10 @@ export function proxy(request: NextRequest) {
   const crawlerResource = ["/robots.txt", "/sitemap.xml", "/sitemap-index.xml", "/news-sitemap.xml", "/news/rss.xml"].includes(pathname);
   const country = request.headers.get("x-vercel-ip-country")?.toUpperCase();
   if (country && blockedCountries.has(country) && !protectedAdminAccess && !protectedSync && !crawlerResource) return blockedResponse();
-  if (pathname === "/") return secure(NextResponse.redirect(new URL("/en", request.url), 308));
+  if (pathname === "/") return redirectPath(request, "/en");
+  if (aboutPath) return redirectPath(request, aboutPath);
+  const catalogPath = await historicalCatalogPath(pathname);
+  if (catalogPath) return redirectPath(request, catalogPath);
   // Public pages have one slashless canonical URL. Preserve query strings while
   // normalising accidental trailing slashes in a single redirect.
   if (pathname.length > 1 && pathname.endsWith("/") && !pathname.startsWith("/api/")) {

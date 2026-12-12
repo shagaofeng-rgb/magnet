@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  recoveredSteel: {"src":"/editorial/construction-waste-magnet-recovery-test.webp","alt":"Recovered steel and crushed concrete in separate sample trays beside a conveyor"},
   guide: { src: "/media/editorial/buyer-guide-material-review.webp", alt: "Bulk material on a conveyor beside generic inspection tools" },
   guideHub: { src: "/media/editorial/blog-hub-process-planning.webp", alt: "Blank process planning sheets, material samples and conveyor layout pieces" },
   industry: { src: "/media/editorial/industry-news-material-sorting.webp", alt: "Generic material sorting conveyors in an industrial setting" },

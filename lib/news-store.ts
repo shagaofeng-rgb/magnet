@@ -1,4 +1,5 @@
 import "server-only";
+import { industryEditions } from "./industry-editions";
 
 import postgres from "postgres";
 import type { Article } from "./editorial";
@@ -22,13 +23,16 @@ export async function listPublishedNews(locale?: Locale) {
   const rows = locale
     ? await sql<{ article: Article }[]>`select article from news_articles where status = 'published' and locale = ${locale} order by published_at desc nulls last`
     : await sql<{ article: Article }[]>`select article from news_articles where status = 'published' order by published_at desc nulls last`;
-  return rows.map(articleFromRow);
+  const news = rows.map(articleFromRow);
+  const editions = industryEditions.filter(item => (!locale || item.locale === locale) &&
+    !news.some(post => post.locale === item.locale && post.seo.slug === item.seo.slug));
+  return news.concat(editions).sort((a, b) => Date.parse(b.publishedAt || "") - Date.parse(a.publishedAt || ""));
 }
 
 export async function getPublishedNewsBySlug(locale: Locale, type: Article["contentType"], slug: string) {
   if (!sql || type === "blog") return undefined;
   const rows = await sql<{ article: Article }[]>`select article from news_articles where status = 'published' and locale = ${locale} and content_type = ${type} and slug = ${slug} limit 1`;
-  return rows[0] ? articleFromRow(rows[0]) : undefined;
+  return rows[0] ? articleFromRow(rows[0]) : industryEditions.find(post => post.locale === locale && post.contentType === type && post.seo.slug === slug);
 }
 
 export async function listAutomationCandidates(limit = 100) {

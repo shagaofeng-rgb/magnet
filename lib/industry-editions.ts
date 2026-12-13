@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "What to save before a conveyor magnet acceptance test",
+    "summary": "Save a representative sample of incoming material before the conveyor magnet arrives. A hand-picked tray of clean steel cans makes a poor acceptance test.",
+    "primaryTopic": "Conveyor magnet acceptance testing",
+    "sections": [
+      {
+        "heading": "What the county has scheduled",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On 9 December, Olmsted County reported that design work on the processing equipment for its materials recovery facility was continuing. Its schedule put equipment arrivals between December 2026 and February 2027. The update offers a useful planning question for other operators preparing to receive sorting equipment."
+          }
+        ]
+      },
+      {
+        "heading": "What will be running when the supplier visits?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An acceptance visit often coincides with an unusually tidy feed. A loader may deliver material from just one route, or a temporary screen may remove the bulky fraction. Neither condition necessarily resembles the mix that the site will process once all collections arrive."
+          }
+        ]
+      },
+      {
+        "heading": "Two loads worth setting aside",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At BZMAGNET we would agree on two sample descriptions in advance. One represents an ordinary collection day. The second records a more difficult mix that the operator actually encounters, such as flattened containers beneath paper. Label each with the collection route, date, upstream sorting steps and a photograph of the belt."
+          }
+        ]
+      },
+      {
+        "heading": "How should a buyer record a missed item?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For an RCYD self-cleaning permanent magnet, ask the trial team to distinguish a steel item left on the belt from an item picked up and dropped back during discharge. The first observation concerns pickup. The second directs attention to the material’s path once it leaves the feed."
+          },
+          {
+            "type": "paragraph",
+            "text": "Keep a separate note of any change to the feed during the visit. The buyer and supplier can then decide which sample to repeat before accepting a result. The county announcement identifies no BZMAGNET supply arrangement."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Olmsted County, Minnesota",
+        "title": "Progress update on the materials recovery facility",
+        "url": "https://www.olmstedcounty.gov/government/county-news-events/county-news/Progress-update-on-the-materials-recovery-facility",
+        "publishedAt": "2026-12-09",
+        "accessedAt": "2026-12-13",
+        "relevanceNote": "Processing equipment delivery schedule"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the RCYD self-cleaning permanent magnet",
+      "href": "/en/products/conveyor-magnetic-separation/rcyd-permanent-magnet-self-dumping-iron-remover-a978ccc9",
+      "text": "Share the feed description and sample weights to discuss a representative test."
+    },
+    "seo": {
+      "metaTitle": "What to save before a conveyor magnet acceptance test",
+      "metaDescription": "Save a representative sample of incoming material before the conveyor magnet arrives. A hand-picked tray of clean steel cans makes a poor acceptance test.",
+      "canonicalPath": "/en/news/industry/conveyor-magnet-site-acceptance-samples",
+      "slug": "conveyor-magnet-site-acceptance-samples",
+      "ogImageAssetId": "recoveryBeltSamples"
+    },
+    "publishedAt": "2026-12-13T10:15:00+08:00",
+    "modifiedAt": "2026-12-13T10:15:00+08:00",
+    "id": "83175000-0802-5908-b4c8-7bcf21dc8037",
+    "audience": "Material recovery facility operators",
+    "hero": {
+      "assetId": "recoveryBeltSamples",
+      "alt": "Suspended cross-belt separator above mixed containers at a recovery facility",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "conveyor-magnet-site-acceptance-samples",
+      "evidenceIds": [
+        "https://www.olmstedcounty.gov/government/county-news-events/county-news/Progress-update-on-the-materials-recovery-facility"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "f9d5bda362c6cc6c9976a92a025d8c48964fe77b88b5bfc21265f7de8170b09a",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Tasmania’s waste target calls for a better conveyor magnet test",
     "summary": "Weigh the steel in the reject bin and check the aggregate leaving the conveyor. The bin alone cannot tell a recycler how much iron escaped.",
     "primaryTopic": "Construction waste recovery",

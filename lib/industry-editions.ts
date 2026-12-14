@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Will a drawer magnet fit above a plastic regrind hopper?",
+    "summary": "Allow room to withdraw the magnetic drawer and handle the collected material. A housing can fit over a regrind hopper while the drawer stays trapped.",
+    "primaryTopic": "Drawer magnet access for plastic regrind",
+    "sections": [
+      {
+        "heading": "Granulation of production scrap",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Recycling International covered Lindner’s move into granulation equipment. Its report identifies in-house processing of production scrap as one application for the Hawk granulator. That brings up a practical layout question for plants returning dry plastic flakes to production."
+          }
+        ]
+      },
+      {
+        "heading": "Where will the drawer go?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Start with a side view of the proposed hopper connection. On a second layer, draw the full length of the removable assembly outside its housing. A post or cable tray that clears the installed unit can sit directly across that second outline."
+          }
+        ]
+      },
+      {
+        "heading": "Check the working area",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A plan view often reveals a different obstruction. Leave room for the operator to handle the assembly and for a container to receive the collected material in the designated maintenance area. Ask the plant team to check that space against the site access plan."
+          }
+        ]
+      },
+      {
+        "heading": "What should go in the filter enquiry?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For the BZMAGNET CBS drawer magnetic filter, pair both views with a sample description. A scoop of clean pellets can look very different from the mix of flakes, fines and long strips that reaches the hopper after a production change."
+          },
+          {
+            "type": "paragraph",
+            "text": "State whether the enquiry covers regrind alone or a blend. Include the proportion by weight and the largest flakes observed. That lets the supplier review flow through the available opening and access for removal together, before anyone commits to a hopper modification."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Recycling International",
+        "title": "Lindner steps into granulation tech solutions",
+        "url": "https://recyclinginternational.com/technology/technology-news/lindner-steps-into-granulation-tech-solutions/65671/",
+        "publishedAt": "2026-12-09",
+        "accessedAt": "2026-12-14",
+        "relevanceNote": "Granulation of in-house production scrap"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the CBS drawer magnetic filter",
+      "href": "/en/products/process-magnets-filters/cbs-drawer-magnetic-filter-9cf9671b",
+      "text": "Send a hopper drawing and a description of the regrind."
+    },
+    "seo": {
+      "metaTitle": "Will a drawer magnet fit above a plastic regrind hopper?",
+      "metaDescription": "Allow room to withdraw the magnetic drawer and handle the collected material. A housing can fit over a regrind hopper while the drawer stays trapped.",
+      "canonicalPath": "/en/news/industry/drawer-magnet-clearance-plastic-regrind",
+      "slug": "drawer-magnet-clearance-plastic-regrind",
+      "ogImageAssetId": "drawerMagnetFlakes"
+    },
+    "publishedAt": "2026-12-14T15:46:51+08:00",
+    "modifiedAt": "2026-12-14T15:46:51+08:00",
+    "id": "9c95ff5e-5cec-5e5a-b85c-18305fe77dbe",
+    "audience": "Plastics processing and regrind operators",
+    "hero": {
+      "assetId": "drawerMagnetFlakes",
+      "alt": "Stainless steel magnetic drawer and a tray of blue and white plastic regrind flakes",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "drawer-magnet-clearance-plastic-regrind",
+      "evidenceIds": [
+        "https://recyclinginternational.com/technology/technology-news/lindner-steps-into-granulation-tech-solutions/65671/"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "3124ba11c88528745dd776be0743210c66632ea4eb40b917d57a1ef4034b7c7c",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "What to save before a conveyor magnet acceptance test",
     "summary": "Save a representative sample of incoming material before the conveyor magnet arrives. A hand-picked tray of clean steel cans makes a poor acceptance test.",
     "primaryTopic": "Conveyor magnet acceptance testing",

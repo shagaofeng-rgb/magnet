@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Which pet food sample should a magnet supplier test?",
+    "summary": "Send the ingredient as it reaches the proposed separator. A finished kibble sample can conceal the flow behaviour of the meal that entered the mixer.",
+    "primaryTopic": "Pet food ingredient magnetic separation",
+    "sections": [
+      {
+        "heading": "A new Romanian pet food plant",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Feed & Additive Magazine reports that Transavia has completed construction and equipment installation at a pet food factory in Drâmbar, Romania. The project covers both wet and dry foods. Those two labels say little about the material passing a particular magnetic separation point."
+          }
+        ]
+      },
+      {
+        "heading": "Where does the sample belong on the flow sheet?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Consider a dry recipe that starts with fine meal and receives oil later. A sample taken before the addition may pour freely. Farther along, the same ingredients can form soft clusters. A bag of finished pieces gives the supplier little indication of either condition."
+          }
+        ]
+      },
+      {
+        "heading": "When the recipe changes",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a shared ingredient line, include the recipe that leaves the most residue as well as the one produced most often. Label the samples with the process step and the ingredient additions already made. Attach a picture showing how each material settles in its container."
+          }
+        ]
+      },
+      {
+        "heading": "What would BZMAGNET ask to see?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a CBZ rotary automatic magnetic separator review, we would ask for the proposed inlet drawing, the range of feed rates and a description of the ferrous material of concern. Confirm that the sample represents the state of the product at that inlet."
+          },
+          {
+            "type": "paragraph",
+            "text": "Agree what the trial must demonstrate. Observations about flow and retained material answer different questions. A buyer should be able to trace both results to a named sample and review any separate hygiene requirements with the plant team."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Feed & Additive Magazine",
+        "title": "Transavia completes €200 million-plus pet food plant in Romania",
+        "url": "https://www.feedandadditive.com/transavia-completes-e200-million-plus-pet-food-plant-in-romania/",
+        "publishedAt": "2026-12-14",
+        "accessedAt": "2026-12-15",
+        "relevanceNote": "Completion of pet food plant construction"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the CBZ rotary automatic magnetic separator",
+      "href": "/en/products/process-magnets-filters/cbz-rotary-automatic-magnetic-separator-cbbcf51c",
+      "text": "Send a process diagram with the proposed sampling point marked."
+    },
+    "seo": {
+      "metaTitle": "Which pet food sample should a magnet supplier test?",
+      "metaDescription": "Send the ingredient as it reaches the proposed separator. A finished kibble sample can conceal the flow behaviour of the meal that entered the mixer.",
+      "canonicalPath": "/en/news/industry/pet-food-magnetic-separator-sampling-point",
+      "slug": "pet-food-magnetic-separator-sampling-point",
+      "ogImageAssetId": "petFoodMealSample"
+    },
+    "publishedAt": "2026-12-15T09:12:30+08:00",
+    "modifiedAt": "2026-12-15T09:12:30+08:00",
+    "id": "dba99b27-7cf6-5aac-8881-cc140a1280e4",
+    "audience": "Pet food processing engineers",
+    "hero": {
+      "assetId": "petFoodMealSample",
+      "alt": "A jar of dry meal and a tray of finished pet food in front of a stainless process hopper",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "pet-food-magnetic-separator-sampling-point",
+      "evidenceIds": [
+        "https://www.feedandadditive.com/transavia-completes-e200-million-plus-pet-food-plant-in-romania/"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "ff5d6e734f6be5fbb19ab224dabccedce19c37a835ed4c1478a0c08014f73a5f",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Will a drawer magnet fit above a plastic regrind hopper?",
     "summary": "Allow room to withdraw the magnetic drawer and handle the collected material. A housing can fit over a regrind hopper while the drawer stays trapped.",
     "primaryTopic": "Drawer magnet access for plastic regrind",

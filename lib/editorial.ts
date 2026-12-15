@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  petFoodMealSample: {"src":"/editorial/pet-food-magnetic-separator-sampling-point.webp","alt":"A jar of dry meal and a tray of finished pet food in front of a stainless process hopper"},
   drawerMagnetFlakes: {"src":"/editorial/drawer-magnet-clearance-plastic-regrind.webp","alt":"Stainless steel magnetic drawer and a tray of blue and white plastic regrind flakes"},
   recoveryBeltSamples: {"src":"/editorial/conveyor-magnet-site-acceptance-samples.webp","alt":"Suspended cross-belt separator above mixed containers at a recovery facility"},
   recoveredSteel: {"src":"/editorial/construction-waste-magnet-recovery-test.webp","alt":"Recovered steel and crushed concrete in separate sample trays beside a conveyor"},

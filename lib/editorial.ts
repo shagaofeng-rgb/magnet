@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  usedMagnetTrays: {"src":"/editorial/magnet-scrap-sorting-neodymium-yield.webp","alt":"Loose curved magnets and magnets still fixed to steel plates in trays beside a recycling drum"},
   petFoodMealSample: {"src":"/editorial/pet-food-magnetic-separator-sampling-point.webp","alt":"A jar of dry meal and a tray of finished pet food in front of a stainless process hopper"},
   drawerMagnetFlakes: {"src":"/editorial/drawer-magnet-clearance-plastic-regrind.webp","alt":"Stainless steel magnetic drawer and a tray of blue and white plastic regrind flakes"},
   recoveryBeltSamples: {"src":"/editorial/conveyor-magnet-site-acceptance-samples.webp","alt":"Suspended cross-belt separator above mixed containers at a recovery facility"},

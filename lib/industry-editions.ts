@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "What does a tonne of sorted magnet scrap contain?",
+    "summary": "Steel backing plates add weight to a magnetic fraction. Weigh backed pieces separately to interpret a sorting trial before the material goes for assay.",
+    "primaryTopic": "Sorting end-of-life magnets",
+    "sections": [
+      {
+        "heading": "Where the magnet recovery process starts",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "RecyclingInside describes how NdCycle2 processes discarded magnets to produce high-purity neodymium metal. Mechanical preparation comes early in the process. Several chemical separation and refining stages follow."
+          }
+        ]
+      },
+      {
+        "heading": "Two pieces with very different value",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Picture two curved magnet segments on a sorting bench. One sits loose in a tray. The other still clings to a heavy steel plate from a motor. Both may turn up in the magnetic fraction."
+          }
+        ]
+      },
+      {
+        "heading": "What the scale actually weighed",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A weighbridge counts the plate along with the magnet. A heavier load can therefore mean that more backing steel came through. The ticket alone tells the buyer little about the amount of neodymium in the shipment."
+          }
+        ]
+      },
+      {
+        "heading": "What to weigh after a drum trial",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a Drum Magnet trial, we would weigh loose magnet pieces, backed assemblies and loose steel separately within a representative sample. Photograph each group beside its weight and keep a sample of the other discharge stream for comparison."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a sale priced on neodymium content, agree on sampling and assay with the refiner. Keep the assay result separate from the percentage of feed that the drum collected. A drum can collect a heavy fraction even when the lot contains very little neodymium."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "RecyclingInside",
+        "title": "NdCycle2 and the recovery of neodymium from used magnets",
+        "url": "https://recyclinginside.com/news/ndcycle2-from-end-of-life-magnets-to-high-purity-neodymium-metal/",
+        "publishedAt": "2026-12-15",
+        "accessedAt": "2026-12-16",
+        "relevanceNote": "Recovery of neodymium from discarded magnets"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the Drum Magnet",
+      "href": "/en/products/recycling-metal-sorting/drum-magnet-fc4f9e43",
+      "text": "Tell us which pieces still carry steel backing plates."
+    },
+    "seo": {
+      "metaTitle": "What does a tonne of sorted magnet scrap contain?",
+      "metaDescription": "Steel backing plates add weight to a magnetic fraction. Weigh backed pieces separately to interpret a sorting trial before the material goes for assay.",
+      "canonicalPath": "/en/news/industry/magnet-scrap-sorting-neodymium-yield",
+      "slug": "magnet-scrap-sorting-neodymium-yield",
+      "ogImageAssetId": "usedMagnetTrays"
+    },
+    "publishedAt": "2026-12-16T09:53:01+08:00",
+    "modifiedAt": "2026-12-16T09:53:01+08:00",
+    "id": "0962c021-dc00-51e0-bba3-29cf2940829b",
+    "audience": "Recycling plant buyers and materials engineers",
+    "hero": {
+      "assetId": "usedMagnetTrays",
+      "alt": "Loose curved magnets and magnets still fixed to steel plates in trays beside a recycling drum",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "magnet-scrap-sorting-neodymium-yield",
+      "evidenceIds": [
+        "https://recyclinginside.com/news/ndcycle2-from-end-of-life-magnets-to-high-purity-neodymium-metal/"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "617aca0528f2df042cb96006115e62fe7f7c08bc937cf4c938aa156715352870",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Which pet food sample should a magnet supplier test?",
     "summary": "Send the ingredient as it reaches the proposed separator. A finished kibble sample can conceal the flow behaviour of the meal that entered the mixer.",
     "primaryTopic": "Pet food ingredient magnetic separation",

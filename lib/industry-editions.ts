@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Can a drawer magnet catch aluminum in a bakery line?",
+    "summary": "Ordinary drawer magnets cannot reliably collect aluminum. A bakery reviewing a metal incident needs to identify the material before specifying a filter.",
+    "primaryTopic": "Ferrous separation in bakeries",
+    "sections": [
+      {
+        "heading": "What Flowers Foods reported",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On December 16, the U.S. Food and Drug Administration posted a December 14 recall announcement from Flowers Foods. The company said it had found pieces of aluminum in selected loaves during an internal review. At the time, it reported no related illnesses or incidents."
+          }
+        ]
+      },
+      {
+        "heading": "Why a steel sample can give the wrong impression",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A supplier drops a steel fragment onto a magnetic tube. It sticks. That demonstration shows how one piece of steel responded under the test conditions. It tells a bakery very little about an aluminum fragment of the same size."
+          }
+        ]
+      },
+      {
+        "heading": "What an ordinary magnetic drawer attracts",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ordinary magnetic drawers attract ferromagnetic material such as pieces of iron. Aluminum behaves differently. A stronger rating on the same type of drawer would still give us no basis for promising aluminum removal."
+          }
+        ]
+      },
+      {
+        "heading": "What we would put in a filter enquiry",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a CBS drawer magnetic filter enquiry, we would ask the bakery to name the target material, describe its size and identify the ingredient stream. A drawing can then show where a magnetic separator might serve a defined ferrous duty."
+          },
+          {
+            "type": "paragraph",
+            "text": "Aluminum needs a separate assessment by the food safety team. The public notice gives no basis for concluding where the fragments entered the bread or which equipment was in use."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Flowers Foods via the U.S. FDA",
+        "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-17",
+        "relevanceNote": "Material and dates in the Flowers Foods recall notice"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the CBS drawer magnetic filter",
+      "href": "/en/products/process-magnets-filters/cbs-drawer-magnetic-filter-9cf9671b",
+      "text": "Which ferrous material do you want to capture, and in which ingredient?"
+    },
+    "seo": {
+      "metaTitle": "Can a drawer magnet catch aluminum in a bakery line?",
+      "metaDescription": "Ordinary drawer magnets cannot reliably collect aluminum. A bakery reviewing a metal incident needs to identify the material before specifying a filter.",
+      "canonicalPath": "/en/news/industry/drawer-magnet-aluminum-bakery-recall",
+      "slug": "drawer-magnet-aluminum-bakery-recall",
+      "ogImageAssetId": "bakeryDrawerMetalSamples"
+    },
+    "publishedAt": "2026-12-17T09:17:41+08:00",
+    "modifiedAt": "2026-12-17T09:17:41+08:00",
+    "id": "1cb55719-aae9-5c54-b6b8-ab30e51e04ab",
+    "audience": "Bakery quality and ingredient processing teams",
+    "hero": {
+      "assetId": "bakeryDrawerMetalSamples",
+      "alt": "Open stainless steel magnetic drawer and separate dishes of metal samples in a bakery",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "drawer-magnet-aluminum-bakery-recall",
+      "evidenceIds": [
+        "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "5d270132170ed0d1e92e9ca65caa5eb6e43e1d46603d14a9ba229b5b428a27d2",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "What does a tonne of sorted magnet scrap contain?",
     "summary": "Steel backing plates add weight to a magnetic fraction. Weigh backed pieces separately to interpret a sorting trial before the material goes for assay.",
     "primaryTopic": "Sorting end-of-life magnets",

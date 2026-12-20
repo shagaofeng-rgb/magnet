@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  rcydAssemblyMaterial: {"src":"/editorial/permanent-conveyor-magnet-material-record.webp","alt":"A self-cleaning overband magnet above an aggregate belt with spare parts nearby"},
   bakeryDrawerMetalSamples: {"src":"/editorial/drawer-magnet-aluminum-bakery-recall.webp","alt":"Open stainless steel magnetic drawer and separate dishes of metal samples in a bakery"},
   usedMagnetTrays: {"src":"/editorial/magnet-scrap-sorting-neodymium-yield.webp","alt":"Loose curved magnets and magnets still fixed to steel plates in trays beside a recycling drum"},
   petFoodMealSample: {"src":"/editorial/pet-food-magnetic-separator-sampling-point.webp","alt":"A jar of dry meal and a tray of finished pet food in front of a stainless process hopper"},

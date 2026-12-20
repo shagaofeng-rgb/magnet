@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Which magnet material is inside a permanent iron remover?",
+    "summary": "A permanent conveyor magnet can appear on a purchasing list without a material specification. Ask for the magnetic material used in the quoted assembly.",
+    "primaryTopic": "Permanent magnet material in conveyor equipment",
+    "sections": [
+      {
+        "heading": "The European supply chain brief",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On 17 December the European Commission’s Joint Research Centre published a brief on the rare-earth permanent magnet supply chain. The authors examined Europe’s dependence on imports at different stages of production."
+          }
+        ]
+      },
+      {
+        "heading": "What a model number can tell you",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A procurement team reviewing exposure to rare-earth supplies may start with a list of every item described as a permanent magnet. The list tells them which suppliers to contact. Only the specification for each assembly can tell them which material was used."
+          }
+        ]
+      },
+      {
+        "heading": "A drive belt and a magnetic assembly",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The same maintenance order might cover a discharge belt, a drive roller and a magnetic assembly. If only the belt is being replaced, a delay in magnetic material supply may have little bearing on that order. The distinction matters when setting spare stock."
+          }
+        ]
+      },
+      {
+        "heading": "The line we would add to a request for quotation",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our RCYD permanent magnet self dumping iron remover listing describes a self-cleaning unit for removing tramp iron from material on a conveyor. The public description does not specify the magnetic material fitted to every order."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ask the supplier to identify the magnetic material against the quoted assembly revision. Keep that reply with the parts drawing. If an alternative material is proposed later, request a fresh check of performance at the agreed working distance."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "European Commission Joint Research Centre",
+        "title": "Analysis of the rare-earth permanent magnet supply chain",
+        "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC147927",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-20",
+        "relevanceNote": "Supply dependence in rare-earth permanent magnets"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the RCYD permanent magnet self dumping iron remover",
+      "href": "/en/products/conveyor-magnetic-separation/rcyd-permanent-magnet-self-dumping-iron-remover-a978ccc9",
+      "text": "Which assembly revision does your purchasing record cover?"
+    },
+    "seo": {
+      "metaTitle": "Which magnet material is inside a permanent iron remover?",
+      "metaDescription": "A permanent conveyor magnet can appear on a purchasing list without a material specification. Ask for the magnetic material used in the quoted assembly.",
+      "canonicalPath": "/en/news/industry/permanent-conveyor-magnet-material-record",
+      "slug": "permanent-conveyor-magnet-material-record",
+      "ogImageAssetId": "rcydAssemblyMaterial"
+    },
+    "publishedAt": "2026-12-20T12:37:04+08:00",
+    "modifiedAt": "2026-12-20T12:37:04+08:00",
+    "id": "04329764-1394-57ed-b793-892f1580beb0",
+    "audience": "Procurement and conveyor maintenance teams",
+    "hero": {
+      "assetId": "rcydAssemblyMaterial",
+      "alt": "A self-cleaning overband magnet above an aggregate belt with spare parts nearby",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "permanent-conveyor-magnet-material-record",
+      "evidenceIds": [
+        "https://publications.jrc.ec.europa.eu/repository/handle/JRC147927"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "f87bbec6a00bcd24b279c4b38f8fb52ccfe1081ef698a2caf584f6eaa3dff7d6",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Can a drawer magnet catch aluminum in a bakery line?",
     "summary": "Ordinary drawer magnets cannot reliably collect aluminum. A bakery reviewing a metal incident needs to identify the material before specifying a filter.",
     "primaryTopic": "Ferrous separation in bakeries",

@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "What does a drum magnet recover from old hard drives?",
+    "summary": "Steel backing plates add weight to the magnetic bin. A buyer needs a representative sample to value the rare earths in it.",
+    "primaryTopic": "Drum magnet trials on dismantled electronics",
+    "sections": [
+      {
+        "heading": "Rare earth research in Germany",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On 19 December HANNOVER MESSE described research by Fraunhofer IKTS and TU Bergakademie Freiberg into recovering rare earth elements from discarded magnets. Hard drives were among the products discussed."
+          }
+        ]
+      },
+      {
+        "heading": "Ten kilograms of loose magnets or assemblies?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Consider two lots from a dismantling bench. One contains loose magnets. The other includes magnets still attached to steel backing plates. Both lots weigh ten kilograms."
+          }
+        ]
+      },
+      {
+        "heading": "The weight of the backing plate",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Even if every piece goes to the magnetic side of a sorting trial, the steel plates add weight to the second lot. Treating the entire ten kilograms as magnet material would overstate what that lot contains."
+          }
+        ]
+      },
+      {
+        "heading": "A sample for the next buyer",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a Drum Magnet trial, we would keep intact assemblies separate from loose pieces at the start. Record the weight of each feed lot and retain samples from both discharge streams, including the pieces left behind."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ask the downstream processor how it will sample and assay the lot before agreeing on a price per kilogram. The magnet trial measures a physical split. An elemental recovery claim also needs the assay and a record of the material entering the process."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "HANNOVER MESSE",
+        "title": "A Treasure Trove of Raw Materials in Electronic Waste",
+        "url": "https://www.hannovermesse.de/en/news/a-treasure-trove-of-raw-materials-in-electronic-waste",
+        "publishedAt": "2026-12-19",
+        "accessedAt": "2026-12-21",
+        "relevanceNote": "Recovery research on discarded magnets"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the Drum Magnet",
+      "href": "/en/products/recycling-metal-sorting/drum-magnet-fc4f9e43",
+      "text": "How were the magnet assemblies dismantled?"
+    },
+    "seo": {
+      "metaTitle": "What does a drum magnet recover from old hard drives?",
+      "metaDescription": "Steel backing plates add weight to the magnetic bin. A buyer needs a representative sample to value the rare earths in it.",
+      "canonicalPath": "/en/news/industry/drum-magnet-electronic-scrap-assay",
+      "slug": "drum-magnet-electronic-scrap-assay",
+      "ogImageAssetId": "driveMagnetSample"
+    },
+    "publishedAt": "2026-12-21T09:27:26+08:00",
+    "modifiedAt": "2026-12-21T09:27:26+08:00",
+    "id": "3b90ceb6-66cc-5079-9ba1-b0bde486fd6a",
+    "audience": "Electronics recyclers and scrap buyers",
+    "hero": {
+      "assetId": "driveMagnetSample",
+      "alt": "Dismantled hard drives and magnet assemblies sorted into a tray on a recycling bench",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "drum-magnet-electronic-scrap-assay",
+      "evidenceIds": [
+        "https://www.hannovermesse.de/en/news/a-treasure-trove-of-raw-materials-in-electronic-waste"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "7fbc7edb124efdae931a2b13f46228986ec7f627148c62d82ee249446530d734",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Which magnet material is inside a permanent iron remover?",
     "summary": "A permanent conveyor magnet can appear on a purchasing list without a material specification. Ask for the magnetic material used in the quoted assembly.",
     "primaryTopic": "Permanent magnet material in conveyor equipment",

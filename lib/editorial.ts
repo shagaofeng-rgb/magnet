@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  driveMagnetSample: {"src":"/editorial/drum-magnet-electronic-scrap-assay.webp","alt":"Dismantled hard drives and magnet assemblies sorted into a tray on a recycling bench"},
   rcydAssemblyMaterial: {"src":"/editorial/permanent-conveyor-magnet-material-record.webp","alt":"A self-cleaning overband magnet above an aggregate belt with spare parts nearby"},
   bakeryDrawerMetalSamples: {"src":"/editorial/drawer-magnet-aluminum-bakery-recall.webp","alt":"Open stainless steel magnetic drawer and separate dishes of metal samples in a bakery"},
   usedMagnetTrays: {"src":"/editorial/magnet-scrap-sorting-neodymium-yield.webp","alt":"Loose curved magnets and magnets still fixed to steel plates in trays beside a recycling drum"},

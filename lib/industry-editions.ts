@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Where can premix collect around a drawer magnet?",
+    "summary": "Look at the housing as well as the rods. Powder left above the drawer can enter the next batch when the line starts again.",
+    "primaryTopic": "Premix carryover in drawer magnets",
+    "sections": [
+      {
+        "heading": "New premix capacity",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On 17 December, Glanbia described an expansion of its premix operations in Suzhou and additional blending and packaging infrastructure in Middlesbrough. The company outlined several projects across its nutrition business."
+          }
+        ]
+      },
+      {
+        "heading": "The last bag of the run",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Consider a blender packing a dark premix in the morning and a lighter one later in the day. The operator sends a picture of clean magnetic rods. The production manager has a different question about the powder on a ledge above them."
+          }
+        ]
+      },
+      {
+        "heading": "Inspecting the transition piece",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The ledge stays in place when the drawer comes out. On a proposed installation, we would trace the product path from the transition piece above the filter to the first joint below it."
+          }
+        ]
+      },
+      {
+        "heading": "A question for the drawing review",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a CBS drawer magnetic filter enquiry, send the changeover procedure and the positions from which the housing can be inspected. Ask the supplier to mark which surfaces leave with the drawer and which stay in the line."
+          },
+          {
+            "type": "paragraph",
+            "text": "The plant can use that drawing to decide where its own cleaning checks belong. A colour change helps illustrate the problem. A visual check alone cannot establish that a batch meets a carryover limit."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Glanbia",
+        "title": "Investing for growth: Expanding Glanbia’s global nutrition manufacturing capabilities",
+        "url": "https://www.glanbia.com/news/investing-growth-expanding-glanbias-global-nutrition-manufacturing-capabilities",
+        "publishedAt": "2026-12-17",
+        "accessedAt": "2026-12-22",
+        "relevanceNote": "Nutrition blending and packaging investments"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the CBS drawer magnetic filter",
+      "href": "/en/products/process-magnets-filters/cbs-drawer-magnetic-filter-9cf9671b",
+      "text": "Can you inspect the surfaces above the drawer?"
+    },
+    "seo": {
+      "metaTitle": "Where can premix collect around a drawer magnet?",
+      "metaDescription": "Look at the housing as well as the rods. Powder left above the drawer can enter the next batch when the line starts again.",
+      "canonicalPath": "/en/news/industry/drawer-magnet-premix-product-carryover",
+      "slug": "drawer-magnet-premix-product-carryover",
+      "ogImageAssetId": "premixChangeover"
+    },
+    "publishedAt": "2026-12-22T09:16:35+08:00",
+    "modifiedAt": "2026-12-22T09:16:35+08:00",
+    "id": "1de091fe-7aec-558b-bd37-3efd4edb17a2",
+    "audience": "Premix producers and process engineers",
+    "hero": {
+      "assetId": "premixChangeover",
+      "alt": "A stainless steel magnetic drawer with parallel rods and sealed premix samples",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "drawer-magnet-premix-product-carryover",
+      "evidenceIds": [
+        "https://www.glanbia.com/news/investing-growth-expanding-glanbias-global-nutrition-manufacturing-capabilities"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "2c114e5814b8a2cf80db926383d20beaa8866efc026a925a42e8569f518c6572",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "What does a drum magnet recover from old hard drives?",
     "summary": "Steel backing plates add weight to the magnetic bin. A buyer needs a representative sample to value the rare earths in it.",
     "primaryTopic": "Drum magnet trials on dismantled electronics",

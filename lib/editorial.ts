@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  premixChangeover: {"src":"/editorial/drawer-magnet-premix-product-carryover.webp","alt":"A stainless steel magnetic drawer with parallel rods and sealed premix samples"},
   driveMagnetSample: {"src":"/editorial/drum-magnet-electronic-scrap-assay.webp","alt":"Dismantled hard drives and magnet assemblies sorted into a tray on a recycling bench"},
   rcydAssemblyMaterial: {"src":"/editorial/permanent-conveyor-magnet-material-record.webp","alt":"A self-cleaning overband magnet above an aggregate belt with spare parts nearby"},
   bakeryDrawerMetalSamples: {"src":"/editorial/drawer-magnet-aluminum-bakery-recall.webp","alt":"Open stainless steel magnetic drawer and separate dishes of metal samples in a bakery"},

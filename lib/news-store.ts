@@ -2,6 +2,7 @@ import "server-only";
 import { industryEditions } from "./industry-editions";
 
 import postgres from "postgres";
+import { revalidatePath, revalidateTag, unstable_cache } from "next/cache";
 import type { Article } from "./editorial";
 import type { CandidateStatus, NewsCandidate } from "./editorial-workflow";
 import type { Locale } from "./i18n";
@@ -18,12 +19,44 @@ export type SourceHealthCandidate = { id: string; requestedDomain: string; canon
 function uuid() { return crypto.randomUUID(); }
 function articleFromRow(row: { article: Article }) { return row.article; }
 
+const publishedTag = "bz-published-news";
+// Bound the cache to one snapshot per build. Untrusted slugs never create keys.
+async function publishedRows() {
+  if (!sql) return [];
+  return sql<{ locale: string; content_type: string; slug: string; article: Article }[]>`
+    select locale, content_type, slug, article from news_articles
+    where status = 'published' order by published_at desc nulls last`;
+}
+const cachedRows = unstable_cache(publishedRows,
+  [publishedTag, process.env.VERCEL_DEPLOYMENT_ID || "local"],
+  { tags: [publishedTag], revalidate: 900 });
+
+function invalidatePublishedNews() {
+  revalidateTag(publishedTag, { expire: 0 });
+  revalidatePath("/sitemap.xml");
+}
+
+export async function publicNewsList(locale?: Locale) {
+  if (!sql) return [];
+  const rows = await cachedRows();
+  return withEditions(rows.filter(row => !locale || row.locale === locale).map(articleFromRow), locale);
+}
+
+export async function publicNewsItem(locale: Locale, type: Article["contentType"], slug: string) {
+  if (!sql || type === "blog") return undefined;
+  const row = (await cachedRows()).find(r => r.locale === locale && r.content_type === type && r.slug === slug);
+  return row?.article ?? industryEditions.find(post => post.locale === locale && post.contentType === type && post.seo.slug === slug);
+}
+
 export async function listPublishedNews(locale?: Locale) {
   if (!sql) return [] as Article[];
   const rows = locale
     ? await sql<{ article: Article }[]>`select article from news_articles where status = 'published' and locale = ${locale} order by published_at desc nulls last`
     : await sql<{ article: Article }[]>`select article from news_articles where status = 'published' order by published_at desc nulls last`;
-  const news = rows.map(articleFromRow);
+  return withEditions(rows.map(articleFromRow), locale);
+}
+
+function withEditions(news: Article[], locale?: Locale) {
   const editions = industryEditions.filter(item => (!locale || item.locale === locale) &&
     !news.some(post => post.locale === item.locale && post.seo.slug === item.seo.slug));
   return news.concat(editions).sort((a, b) => Date.parse(b.publishedAt || "") - Date.parse(a.publishedAt || ""));
@@ -179,6 +212,8 @@ export async function saveGeneratedArticle(candidateId: string, article: Article
         ), updated_at = now()
       where id = ${candidateId} and site_id = 'bzmagnet'`;
   });
+  // Upserts may replace a previously published record.
+  invalidatePublishedNews();
 }
 
 export async function setArticleState(article: Article, state: Extract<CandidateStatus, Article["status"]>, reasons: string[] = [], publishedAt?: string) {
@@ -194,6 +229,8 @@ export async function setArticleState(article: Article, state: Extract<Candidate
         ), updated_at = now()
       where article_id = ${article.id} and site_id = 'bzmagnet'`;
   });
+  // Also covers a failed post-publication check that withdraws the article.
+  invalidatePublishedNews();
   return updated;
 }
 

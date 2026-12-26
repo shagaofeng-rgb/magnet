@@ -3,7 +3,7 @@ import { createHash, randomUUID } from "node:crypto";
 import { storeInternalLead } from "@/lib/admin-store";
 import { companyEmail } from "@/lib/contact";
 import { deliverInquiryEmails } from "@/lib/inquiry-delivery";
-import { isSubmissionId, isValidInquiry } from "@/lib/inquiry-validation";
+import { internalInquiryContext, isSubmissionId, isValidInquiry } from "@/lib/inquiry-validation";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -25,7 +25,7 @@ export async function POST(request: NextRequest) {
   const minute = Math.floor(Date.now() / 60_000);
   // The reserved company address plus an explicit marker keeps our own delivery
   // checks visible in the queue without treating them as customer enquiries.
-  const testSubmission = email === companyEmail && input.attribution?.context === "internal-delivery-check";
+  const testSubmission = email === companyEmail && input.attribution?.context === internalInquiryContext;
   try {
     const attribution = { ...input.attribution, ...(testSubmission ? { test_submission: true } : {}) };
     const saved = await storeInternalLead(leadId, `inquiry-rate:${rateHash}:${minute}`, input, attribution);

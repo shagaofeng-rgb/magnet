@@ -4,7 +4,7 @@ import { createHmac, randomUUID } from "node:crypto";
 import type { NextRequest } from "next/server";
 import postgres from "postgres";
 import { resolveAdminDateRange } from "@/lib/admin-date-range";
-import { campaignValue, externalReferrerHost, isProductDetailPath } from "@/lib/site-attribution";
+import { campaignValue, externalReferrerHost, isInternalAuditCampaign, isProductDetailPath } from "@/lib/site-attribution";
 
 const SITE_ID = "bzmagnet";
 const cleanUrl = (value: string | undefined) => value?.trim().replace(/^(['"])(.*)\1$/, "$2") || undefined;
@@ -48,13 +48,14 @@ function attribution(input: AnalyticsInput, hostname: string) {
     : referrerHost ? "referral" : source ? "campaign" : "direct";
   return { channel, source, medium, campaign, content, term, referrerHost };
 }
-function classify(request: NextRequest, referrerHost: string | null): { trafficClass: TrafficClass; reason: string | null } {
+function classify(request: NextRequest, { source, medium, referrerHost }: ReturnType<typeof attribution>): { trafficClass: TrafficClass; reason: string | null } {
   const agent = request.headers.get("user-agent") || "";
   const host = (request.headers.get("host") || "").toLowerCase();
   const ip = clientIp(request);
   const internalIps = new Set((process.env.ANALYTICS_INTERNAL_IPS || "").split(",").map((item) => item.trim()).filter(Boolean));
   const excluded = (process.env.ANALYTICS_EXCLUDED_REFERRERS || "collects").split(",").map((item) => item.trim().toLowerCase()).filter(Boolean);
   if (host.includes("localhost") || host.includes("vercel.app")) return { trafficClass: "test", reason: "preview_or_local_host" };
+  if (isInternalAuditCampaign(source, medium)) return { trafficClass: "test", reason: "internal_qa_campaign" };
   if (ip && internalIps.has(ip)) return { trafficClass: "internal", reason: "configured_internal_ip" };
   if (/bot|crawler|spider|lighthouse|headless|puppeteer|playwright|selenium|curl|wget/i.test(agent)) return { trafficClass: "automation", reason: "automated_user_agent" };
   if (excluded.some((item) => referrerHost === item || Boolean(referrerHost?.includes(item)))) return { trafficClass: "test", reason: "excluded_referrer" };
@@ -71,7 +72,7 @@ export async function collectAnalyticsEvent(request: NextRequest, input: Analyti
   }
   const event = String(input.event), eventId = isUuid(input.eventId) ? input.eventId : randomUUID();
   const sessionId = input.sessionId, visitorKey = input.visitorId, path = input.path, locale = input.locale;
-  const source = attribution(input, request.nextUrl.hostname), classification = classify(request, source.referrerHost);
+  const source = attribution(input, request.nextUrl.hostname), classification = classify(request, source);
   const userAgent = request.headers.get("user-agent") || null;
   const country = (request.headers.get("x-vercel-ip-country") || "").toUpperCase();
   const countryCode = /^[A-Z]{2}$/.test(country) && country !== "XX" ? country : null;

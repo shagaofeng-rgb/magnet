@@ -1,6 +1,10 @@
 import type { InquiryAttribution } from "./inquiry-validation";
 
 export const campaignKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"] as const;
+
+export function isInternalAuditCampaign(source: string | null, medium: string | null) {
+  return source === "bzmagnet-internal-qa" && medium === "qa";
+}
 const key = "bzmagnet_attribution_v1";
 let fallback: InquiryAttribution | undefined;
 

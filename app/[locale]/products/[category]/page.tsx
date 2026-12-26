@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
 import { ProductCategoryCatalog } from "@/components/ProductCategoryCatalog";
-import { families, products } from "@/lib/content";
+import { canonicalCatalogPage, catalogPageCount, catalogPageHref, type CatalogSearch } from "@/lib/catalog-pagination";
+import { families } from "@/lib/content";
 import { isLocale, localePath, type Locale } from "@/lib/i18n";
 import { alternates } from "@/lib/seo";
 import { findProductByLegacySlug, legacyCategoryPathForSlug, productPathFor, publicProducts } from "@/lib/product-model";
@@ -11,7 +12,12 @@ import { uiCopy } from "@/lib/ui-copy";
 
 export async function generateStaticParams() { return families.flatMap((family) => ["en", "es", "pt", "ar", "ru"].map((locale) => ({ locale, category: family.slug }))); }
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string; category: string }> }): Promise<Metadata> {
+type CategoryProps = {
+  params: Promise<{ locale: string; category: string }>;
+  searchParams: Promise<CatalogSearch>;
+};
+
+export async function generateMetadata({ params, searchParams }: CategoryProps): Promise<Metadata> {
   const { locale, category } = await params;
   if (!isLocale(locale)) return {};
   const family = families.find((item) => item.slug === category);
@@ -19,7 +25,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const familyIndex = families.findIndex((item) => item.key === family.key);
   const copy = homeCopy[locale];
   const title = copy.categories[familyIndex].title;
-  return { title: { absolute: `${title} | BZMAGNET` }, description: copy.categories[familyIndex].description, alternates: alternates(locale, `products/${family.slug}`) };
+  const itemCount = publicProducts.filter((product) => product.familyId === family.key).length;
+  const page = canonicalCatalogPage(await searchParams, catalogPageCount(itemCount), family.key === "conveyor");
+  const location = catalogPageHref("products/" + family.slug, "", page);
+  return { title: { absolute: title + " | BZMAGNET" }, description: copy.categories[familyIndex].description, alternates: alternates(locale, location) };
 }
 
 export default async function Family({ params }: { params: Promise<{ locale: string; category: string }> }) {
@@ -35,7 +44,7 @@ export default async function Family({ params }: { params: Promise<{ locale: str
   }
   const copy = homeCopy[locale];
   const familyIndex = families.findIndex((item) => item.key === family.key);
-  const items = products.filter((product) => product.family === family.key);
+  const items = publicProducts.filter((product) => product.familyId === family.key);
   if (!items.length) notFound();
   const images: Record<string, string> = {
     conveyor: "/media/generated/category-conveyor-context.webp",
@@ -43,18 +52,25 @@ export default async function Family({ params }: { params: Promise<{ locale: str
     recycling: "/media/generated/category-recycling-sorting-context.webp",
     process: "/media/generated/category-process-flow-context.webp",
   };
-  const catalogItems = items.flatMap((product) => {
-    const record = publicProducts.find((item) => item.id === product.id);
-    if (!record) return [];
-    return [{ id: product.id, title: product.locales[locale].title, summary: product.locales[locale].summary,
-      model: product.model || undefined, productType: record.productType,
-      image: product.approvedImage.src, alt: product.approvedImage.alt[locale], href: productPathFor(locale, record) }];
+  const categoryPath = localePath(locale, "products/" + family.slug);
+  const catalogItems = items.map((product) => {
+    const image = product.media[0];
+    return {
+      id: product.id,
+      title: product.locale[locale].title,
+      summary: product.locale[locale].summary,
+      model: product.model || undefined,
+      productType: product.productType,
+      image: image.src,
+      alt: image.alt[locale],
+      href: productPathFor(locale, product),
+    };
   });
   return <>
     <PageHero eyebrow={copy.browseTitle} title={copy.categories[familyIndex].title} intro={copy.categories[familyIndex].description}
       image={images[family.key]} ctaHref={localePath(locale, "request-quote")} ctaLabel={uiCopy[locale].footer.quote} />
-    <section className="section catalog-section"><div className="shell">
-      <ProductCategoryCatalog locale={locale} items={catalogItems} showMagnetFilters={family.key === "conveyor"} />
+    <section className="section catalog-section" id="catalog"><div className="shell">
+      <ProductCategoryCatalog locale={locale} path={categoryPath} items={catalogItems} showMagnetFilters={family.key === "conveyor"} />
     </div></section>
   </>;
 }

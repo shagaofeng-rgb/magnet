@@ -78,7 +78,7 @@ main#content .card-link:hover{text-decoration:underline;text-underline-offset:4p
 /* Real catalog search and pagination. */
 .catalog-controls{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
 .catalog-chips{display:flex;flex-wrap:wrap;gap:8px}
-.catalog-chips button,.catalog-pagination button{background:#fff;border:1px solid #cbdbe5;border-radius:4px;min-height:41px;padding:8px 14px;color:#11283e;font-size:.8rem;font-weight:700;cursor:pointer}
+.catalog-chips button,.catalog-pagination button,.catalog-page-link{background:#fff;border:1px solid #cbdbe5;border-radius:4px;min-height:41px;padding:8px 14px;color:#11283e;font-size:.8rem;font-weight:700;cursor:pointer}
 .catalog-chips button[aria-pressed=true]{background:#11283e;border-color:#11283e;color:#fff}
 .catalog-search{min-width:240px}
 .catalog-search input{width:100%;min-height:42px;border:1px solid #cbdbe5;border-radius:4px;padding:9px 13px;background:#fff;color:#11283e;font-size:.85rem}
@@ -93,6 +93,11 @@ main#content .card-link:hover{text-decoration:underline;text-underline-offset:4p
 .catalog-empty{padding:50px 25px;border:1px dashed #bccbd5;border-radius:7px;background:#f8fafb;color:#536778;text-align:center}
 .catalog-pagination{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:30px;font-size:.82rem;color:#536778}
 .catalog-pagination button:disabled{opacity:.45;cursor:default}
+#catalog{scroll-margin-top:100px}
+.catalog-page-numbers{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.catalog-page-link{display:inline-flex;align-items:center;justify-content:center;min-width:41px;text-decoration:none}
+.catalog-page-link[aria-current=page]{background:#11283e;border-color:#11283e;color:#fff;cursor:default}
+@media(max-width:650px){.catalog-pagination:has(.catalog-page-numbers){flex-wrap:wrap;gap:8px 12px}.catalog-page-numbers{order:-1;flex-basis:100%}}
 
 /* Industry and solution details. */
 .context-steps{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}

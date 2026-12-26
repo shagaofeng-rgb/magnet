@@ -44,6 +44,7 @@ function conversionTarget(anchor: HTMLAnchorElement) {
   const url = new URL(anchor.href);
   if (url.origin === window.location.origin && /\/(request-quote|about-contact)$/.test(url.pathname)) return url.pathname;
   if (url.protocol === "mailto:") return "email";
+  if (url.protocol === "tel:") return "phone";
   if (url.hostname === "wa.me") return "whatsapp";
   if (url.hostname === "maps.app.goo.gl") return "google-maps";
 }

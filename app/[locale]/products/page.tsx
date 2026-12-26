@@ -6,7 +6,7 @@ import { PageHero } from "@/components/PageHero";
 import { families, products } from "@/lib/content";
 import { isLocale, localePath, type Locale } from "@/lib/i18n";
 import { alternates } from "@/lib/seo";
-import { homeCopy } from "@/lib/site-copy";
+import { homeCopy, pageCopy } from "@/lib/site-copy";
 import { uiCopy } from "@/lib/ui-copy";
 
 const sectionTitles: Record<Locale, string> = {
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const copy = homeCopy[locale];
-  return { title: { absolute: `${copy.browseTitle} | BZMAGNET` }, description: copy.heroBody, alternates: alternates(locale, "products") };
+  return { title: { absolute: `${copy.browseTitle} | BZMAGNET` }, description: pageCopy[locale].products, alternates: alternates(locale, "products") };
 }
 
 export default async function Products({ params }: { params: Promise<{ locale: string }> }) {
@@ -34,7 +34,7 @@ export default async function Products({ params }: { params: Promise<{ locale: s
     "/media/generated/category-process-flow-context.webp",
   ];
   return <>
-    <PageHero eyebrow={copy.browseTitle} title={copy.browseTitle} intro={copy.heroBody}
+    <PageHero eyebrow={copy.browseTitle} title={copy.browseTitle} intro={pageCopy[activeLocale].products}
       ctaHref={localePath(activeLocale, "request-quote")} ctaLabel={uiCopy[activeLocale].footer.quote} />
     <section className="section listing-section"><div className="shell">
       <div className="section-head"><div><span className="eyebrow">{copy.browseTitle}</span><h2>{sectionTitles[activeLocale]}</h2></div><p>{copy.heroBody}</p></div>

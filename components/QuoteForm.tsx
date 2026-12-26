@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
-import type { InquiryAttribution } from "@/lib/inquiry-validation";
+import { internalInquiryContext, type InquiryAttribution } from "@/lib/inquiry-validation";
 import { quoteCopy } from "@/lib/site-copy";
 import { campaignValue, sessionAttribution } from "@/lib/site-attribution";
 
@@ -19,10 +19,10 @@ export function QuoteForm({ locale, productAttribution }: { locale: Locale; prod
     setState(copy.sending);
     const form = event.currentTarget;
     const formData = new FormData(form);
-    const body = JSON.stringify({
-      ...Object.fromEntries(formData),
-      attribution: { ...captureAttribution(), ...productAttribution, locale },
-    });
+    const captured = captureAttribution();
+    const attribution = { ...captured, ...productAttribution, locale };
+    if (captured.context === internalInquiryContext) attribution.context = internalInquiryContext;
+    const body = JSON.stringify({ ...Object.fromEntries(formData), attribution });
     try {
       if (attempt.current?.body !== body) attempt.current = { body, id: crypto.randomUUID() };
       const response = await fetch("/api/inquiries", {

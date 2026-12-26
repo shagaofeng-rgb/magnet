@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo } from "react";
+import { catalogPageCount, catalogPageHref, catalogPageSize } from "@/lib/catalog-pagination";
 import type { Locale } from "@/lib/i18n";
 import { ProductPhoto } from "./ProductPhoto";
 
@@ -25,9 +26,12 @@ const copy: Record<Locale, { search: string; all: string; permanent: string; ele
   ru: { search: "Поиск моделей", all: "Все оборудование", permanent: "Постоянный", electromagnetic: "Электромагнитный", empty: "Опубликованные продукты по запросу не найдены.", previous: "Назад", next: "Далее", view: "Открыть продукт", page: "Страница" },
 };
 
-const PAGE_SIZE = 9;
-
-export function ProductCategoryCatalog({ locale, items, showMagnetFilters = false }: { locale: Locale; items: CatalogItem[]; showMagnetFilters?: boolean }) {
+export function ProductCategoryCatalog({ locale, path, items, showMagnetFilters = false }: {
+  locale: Locale;
+  path: string;
+  items: CatalogItem[];
+  showMagnetFilters?: boolean;
+}) {
   const params = useSearchParams();
   const query = params.get("q")?.slice(0, 80) || "";
   const magnet = showMagnetFilters ? params.get("magnet") : null;
@@ -38,9 +42,10 @@ export function ProductCategoryCatalog({ locale, items, showMagnetFilters = fals
     const matchesFilter = filter === "all" || item.productType.toLowerCase().includes(filter);
     return matchesQuery && matchesFilter;
   }), [items, query, filter]);
-  const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const pageCount = catalogPageCount(filtered.length);
   const page = Math.min(pageCount, Math.max(1, Number.parseInt(params.get("page") || "1", 10) || 1));
-  const visible = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const visible = filtered.slice((page - 1) * catalogPageSize, page * catalogPageSize);
+  const hrefForPage = (target: number) => catalogPageHref(path, params.toString(), target) + "#catalog";
   function update(changes: Record<string, string>) {
     const url = new URL(window.location.href);
     for (const [key, value] of Object.entries(changes)) {
@@ -62,9 +67,15 @@ export function ProductCategoryCatalog({ locale, items, showMagnetFilters = fals
       <div className="catalog-card-body">{item.model && <span className="eyebrow">{item.model}</span>}<h2><Link href={item.href}>{item.title}</Link></h2><p>{item.summary}</p><Link className="card-link" href={item.href}>{t.view} <span aria-hidden="true">→</span></Link></div>
     </article>)}</div> : <div className="catalog-empty" role="status">{t.empty}</div>}
     {pageCount > 1 && <nav className="catalog-pagination" aria-label={t.page}>
-      <button type="button" onClick={() => update({ page: page === 2 ? "" : String(page - 1) })} disabled={page === 1}>{t.previous}</button>
-      <span>{t.page} {page} / {pageCount}</span>
-      <button type="button" onClick={() => update({ page: String(page + 1) })} disabled={page === pageCount}>{t.next}</button>
+      {page > 1 ? <Link className="catalog-page-link" href={hrefForPage(page - 1)} prefetch={false}>{t.previous}</Link> : <button type="button" disabled>{t.previous}</button>}
+      <ul className="catalog-page-numbers">
+        {Array.from({ length: pageCount }, (_, index) => index + 1).map((target) => <li key={target}>
+          {target === page ?
+            <span className="catalog-page-link" aria-current="page" aria-label={t.page + " " + target}>{target}</span> :
+            <Link className="catalog-page-link" href={hrefForPage(target)} aria-label={t.page + " " + target} prefetch={false}>{target}</Link>}
+        </li>)}
+      </ul>
+      {page < pageCount ? <Link className="catalog-page-link" href={hrefForPage(page + 1)} prefetch={false}>{t.next}</Link> : <button type="button" disabled>{t.next}</button>}
     </nav>}
   </>;
 }

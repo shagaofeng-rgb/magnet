@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { isSubmissionId, isValidInquiry, isValidInquiryAttribution } from "../lib/inquiry-validation.ts";
-import { campaignValue, externalReferrerHost, isProductDetailPath } from "../lib/site-attribution.ts";
+import { campaignValue, externalReferrerHost, isInternalAuditCampaign, isProductDetailPath } from "../lib/site-attribution.ts";
 
 test("accepts localized product names and URL attribution", () => {
   assert.equal(isValidInquiryAttribution({ product_name: "فاصل مغناطيسي & صيانة", source: "/ar/request-quote?utm_source=google&x=1" }), true);
@@ -32,4 +32,11 @@ test("analytics keeps referrer hosts and distinguishes products from catalog pag
   assert.equal(isProductDetailPath("/en/products/mineral-bulk-separation"), false);
   assert.equal(isProductDetailPath("/en/products/category/old-family"), false);
   assert.equal(isProductDetailPath("/ar/products/mineral-bulk-separation/model-123"), true);
+});
+
+test("only the reserved release QA campaign is isolated from valid traffic", () => {
+  assert.equal(isInternalAuditCampaign("bzmagnet-internal-qa", "qa"), true);
+  assert.equal(isInternalAuditCampaign("bzmagnet-internal-qa", "email"), false);
+  assert.equal(isInternalAuditCampaign("partner", "qa"), false);
+  assert.equal(isInternalAuditCampaign(null, null), false);
 });

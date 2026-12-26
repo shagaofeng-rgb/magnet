@@ -1,3 +1,5 @@
+export const internalInquiryContext = "internal-delivery-check";
+
 export type InquiryAttribution = {
   context?: string;
   product?: string;

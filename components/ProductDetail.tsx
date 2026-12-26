@@ -4,8 +4,9 @@ import { JsonLd } from "./JsonLd";
 import { ProductDetailTabs } from "./ProductDetailTabs";
 import { ProductPhoto } from "./ProductPhoto";
 import { type Locale, localePath, origin } from "@/lib/i18n";
-import { type ProductRecord, productCategoryPath, productPathFor, visibleRows } from "@/lib/product-model";
+import { type ProductRecord, productCategoryPath, productPathFor, publicProducts, visibleRows } from "@/lib/product-model";
 import { relatedArticleLinks } from "@/lib/product-content-relations";
+import { productBuyerBrief } from "@/lib/product-buyer-copy";
 import { detailedProductLocalization } from "@/lib/product-localizations";
 
 type DetailCopy = {
@@ -19,6 +20,7 @@ type DetailCopy = {
   imageReference: string;
   imageAvailable: string;
   overview: string;
+  relatedEquipment: string;
   needHelp: string;
   finalMessage: string;
 };
@@ -28,31 +30,31 @@ const copy: Record<Locale, DetailCopy> = {
     home: "Home", products: "Products", breadcrumb: "Breadcrumb", quote: "Request a Quote",
     model: "Model", viewDetails: "Product Details", viewSpecs: "View Specifications",
     imageReference: "Product image for reference; final configuration is confirmed according to project requirements.", imageAvailable: "Image available on request",
-    overview: "Overview", needHelp: "Need Help Reviewing This Equipment?", finalMessage: "Send your material and process details. We will help you review suitable equipment options and prepare a quotation.",
+    overview: "Overview", relatedEquipment: "Compare related equipment", needHelp: "Need Help Reviewing This Equipment?", finalMessage: "Send your material and process details. We will help you review suitable equipment options and prepare a quotation.",
   },
   es: {
     home: "Inicio", products: "Productos", breadcrumb: "Ruta de navegación", quote: "Solicitar cotización",
     model: "Modelo", viewDetails: "Detalles del producto", viewSpecs: "Ver especificaciones",
     imageReference: "Imagen del producto como referencia; la configuración final se confirma según los requisitos del proyecto.", imageAvailable: "Imagen disponible bajo solicitud",
-    overview: "Resumen", needHelp: "¿Necesita ayuda para revisar este equipo?", finalMessage: "Envíe los detalles de su material y proceso. Le ayudaremos a revisar opciones adecuadas y preparar una cotización.",
+    overview: "Resumen", relatedEquipment: "Compare equipos relacionados", needHelp: "¿Necesita ayuda para revisar este equipo?", finalMessage: "Envíe los detalles de su material y proceso. Le ayudaremos a revisar opciones adecuadas y preparar una cotización.",
   },
   pt: {
     home: "Início", products: "Produtos", breadcrumb: "Caminho de navegação", quote: "Solicitar cotação",
     model: "Modelo", viewDetails: "Detalhes do produto", viewSpecs: "Ver especificações",
     imageReference: "Imagem do produto para referência; a configuração final é confirmada conforme os requisitos do projeto.", imageAvailable: "Imagem disponível mediante solicitação",
-    overview: "Visão geral", needHelp: "Precisa de ajuda para avaliar este equipamento?", finalMessage: "Envie os detalhes do material e do processo. Ajudaremos a avaliar opções adequadas e preparar uma cotação.",
+    overview: "Visão geral", relatedEquipment: "Compare equipamentos relacionados", needHelp: "Precisa de ajuda para avaliar este equipamento?", finalMessage: "Envie os detalhes do material e do processo. Ajudaremos a avaliar opções adequadas e preparar uma cotação.",
   },
   ar: {
     home: "الرئيسية", products: "المنتجات", breadcrumb: "مسار التنقل", quote: "اطلب عرض سعر",
     model: "الطراز", viewDetails: "تفاصيل المنتج", viewSpecs: "عرض المواصفات",
     imageReference: "صورة المنتج للمرجعية؛ يتم تأكيد التهيئة النهائية وفق متطلبات المشروع.", imageAvailable: "الصورة متاحة عند الطلب",
-    overview: "نظرة عامة", needHelp: "هل تحتاج إلى مساعدة لمراجعة هذه المعدات؟", finalMessage: "أرسل تفاصيل المادة والعملية. سنساعدك في مراجعة الخيارات المناسبة وإعداد عرض سعر.",
+    overview: "نظرة عامة", relatedEquipment: "قارن المعدات ذات الصلة", needHelp: "هل تحتاج إلى مساعدة لمراجعة هذه المعدات؟", finalMessage: "أرسل تفاصيل المادة والعملية. سنساعدك في مراجعة الخيارات المناسبة وإعداد عرض سعر.",
   },
   ru: {
     home: "Главная", products: "Продукция", breadcrumb: "Навигационная цепочка", quote: "Запросить предложение",
     model: "Модель", viewDetails: "Описание изделия", viewSpecs: "Смотреть характеристики",
     imageReference: "Изображение изделия приведено для справки; окончательная конфигурация подтверждается по требованиям проекта.", imageAvailable: "Изображение предоставляется по запросу",
-    overview: "Обзор", needHelp: "Нужна помощь в оценке этого оборудования?", finalMessage: "Отправьте сведения о материале и процессе. Мы поможем рассмотреть подходящие варианты и подготовить предложение.",
+    overview: "Обзор", relatedEquipment: "Сравните похожее оборудование", needHelp: "Нужна помощь в оценке этого оборудования?", finalMessage: "Отправьте сведения о материале и процессе. Мы поможем рассмотреть подходящие варианты и подготовить предложение.",
   },
 };
 
@@ -78,6 +80,7 @@ function productImageAlt(locale: Locale, title: string) {
 export function ProductDetail({ product, locale }: { product: ProductRecord; locale: Locale }) {
   const t = copy[locale];
   const localized = product.locale[locale];
+  const buyerBrief = productBuyerBrief(product.id, locale);
   const familyName = familyNames[locale][product.familyId] || product.familyLabel;
   const images = product.media.filter((media) => media.type === "product" && media.approved && !media.aiGenerated);
   const mainImage = images.find((image) => image.isPrimary) ?? images[0];
@@ -85,6 +88,10 @@ export function ProductDetail({ product, locale }: { product: ProductRecord; loc
   const technicalLocale = portugueseDetail ? "pt" : "en";
   const technical = portugueseDetail ?? (locale === "en" ? englishDetails(product) : null);
   const relatedArticles = locale === "en" ? relatedArticleLinks(product.id, locale) : [];
+  const relatedEquipment = product.relatedProductIds.flatMap((id) => {
+    const candidate = publicProducts.find((item) => item.id === id && item.id !== product.id);
+    return candidate ? [candidate] : [];
+  });
   const publicPath = productPathFor(locale, product);
   const quote = `${localePath(locale, "request-quote")}?product=${encodeURIComponent(product.id)}`;
   const crumbs = [
@@ -95,7 +102,7 @@ export function ProductDetail({ product, locale }: { product: ProductRecord; loc
   ];
 
   return <>
-    <JsonLd data={{ "@context": "https://schema.org", "@type": "WebPage", name: localized.title, description: localized.summary, url: `${origin}${publicPath}`, inLanguage: locale }} />
+    <JsonLd data={{ "@context": "https://schema.org", "@type": "WebPage", name: localized.title, description: buyerBrief ?? localized.summary, url: `${origin}${publicPath}`, inLanguage: locale }} />
     <JsonLd data={{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, item: `${origin}${item.path}` })) }} />
     {technical && <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: technical.faq.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) }} />}
 
@@ -112,7 +119,7 @@ export function ProductDetail({ product, locale }: { product: ProductRecord; loc
           <span className="eyebrow">{familyName}</span>
           <h1>{localized.title}</h1>
           {product.model && <p className="product-model">{t.model} <bdi>{product.model}</bdi></p>}
-          {locale === "en" && product.model === "RCYD" && <p className="product-intro">A self-cleaning permanent magnetic separator for removing tramp iron from conveyor-fed material. Share your belt width, feed depth and mounting height to confirm the fit.</p>}
+          {buyerBrief && <p className="product-intro">{buyerBrief}</p>}
         </div>
         <figure className="product-gallery">
           {mainImage ? <>
@@ -143,6 +150,11 @@ export function ProductDetail({ product, locale }: { product: ProductRecord; loc
       <div className="product-content">
         {technical ? <TechnicalProductDetails detail={technical} locale={technicalLocale} overview={localized.description} /> :
           <Section id="overview" title={t.overview}><p>{localized.description}</p></Section>}
+        {relatedEquipment.length > 0 && <Section id="related-equipment" title={t.relatedEquipment}>
+          <ul className="product-guide-links">{relatedEquipment.map((item) => <li key={item.id}>
+            <Link href={productPathFor(locale, item)}>{item.locale[locale].title}</Link>
+          </li>)}</ul>
+        </Section>}
         {relatedArticles.length > 0 && <Section id="related-guides" title="Related Guides and News">
           <ul className="product-guide-links">{relatedArticles.map((item) => <li key={item.id}><Link href={item.href}>{item.label}</Link></li>)}</ul>
         </Section>}

@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Which crusher drawing should a conveyor magnet supplier use?",
+    "summary": "Ask for the approved feed conveyor drawing before releasing a magnet support for fabrication. A crusher delivery date cannot settle the mounting dimensions.",
+    "primaryTopic": "Conveyor magnet support dimensions",
+    "sections": [
+      {
+        "heading": "A change in the crusher delivery schedule",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In its 22 December update on True North in Manitoba, 1911 Gold said it expected its cone crusher and control panel in the first quarter of 2027. The company had previously expected delivery in November 2026."
+          }
+        ]
+      },
+      {
+        "heading": "When the belt elevation changes",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A plant designer may show the feed belt at one elevation in the initial layout. A later drawing can move the transfer point while leaving the support steel at its original level."
+          }
+        ]
+      },
+      {
+        "heading": "How much space is left?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In a hypothetical revision, the belt rises by 80 mm beneath a fixed magnet. The gap to the belt shrinks by 80 mm. Any increase in the depth of material takes up more of the space above the load."
+          }
+        ]
+      },
+      {
+        "heading": "Which measurements belong on the order?",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "To request a quote for an RCYD self-cleaning permanent magnet, send the belt width, material depth and proposed suspension height on the same cross-section. Identify the drawing revision and label whether the height starts at the belt surface or the top of the load."
+          },
+          {
+            "type": "paragraph",
+            "text": "We would wait for the conveyor designer to confirm that section before ordering the steel. The buyer can still compare equipment prices while waiting for the interface drawing."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "1911 Gold Corporation",
+        "title": "1911 Gold Provides Operational Update for True North",
+        "url": "https://www.prnewswire.com/news-releases/1911-gold-provides-operational-update-for-true-north-302973283.html",
+        "publishedAt": "2026-12-22",
+        "accessedAt": "2026-12-26",
+        "relevanceNote": "Crusher delivery and commissioning schedule"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the RCYD self-cleaning permanent magnet",
+      "href": "/en/products/conveyor-magnetic-separation/rcyd-permanent-magnet-self-dumping-iron-remover-a978ccc9",
+      "text": "Which drawing revision sets the belt elevation?"
+    },
+    "seo": {
+      "metaTitle": "Which crusher drawing should a conveyor magnet supplier use?",
+      "metaDescription": "Ask for the approved feed conveyor drawing before releasing a magnet support for fabrication. A crusher delivery date cannot settle the mounting dimensions.",
+      "canonicalPath": "/en/news/industry/crusher-delivery-conveyor-magnet-drawing",
+      "slug": "crusher-delivery-conveyor-magnet-drawing",
+      "ogImageAssetId": "crusherConveyorSection"
+    },
+    "publishedAt": "2026-12-26T09:14:17+08:00",
+    "modifiedAt": "2026-12-26T09:14:17+08:00",
+    "id": "bfc8a82c-8d17-5c7a-9555-753f3d435160",
+    "audience": "Crushing plant engineers and conveyor designers",
+    "hero": {
+      "assetId": "crusherConveyorSection",
+      "alt": "An industrial cone crusher on a transport frame beneath a conveyor",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "crusher-delivery-conveyor-magnet-drawing",
+      "evidenceIds": [
+        "https://www.prnewswire.com/news-releases/1911-gold-provides-operational-update-for-true-north-302973283.html"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "60c31715293e76f175d72beaf8f0451073de219a4ad3ca3e59ff265a0f11ecf9",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Where can premix collect around a drawer magnet?",
     "summary": "Look at the housing as well as the rods. Powder left above the drawer can enter the next batch when the line starts again.",
     "primaryTopic": "Premix carryover in drawer magnets",

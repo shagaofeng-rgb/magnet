@@ -5,27 +5,27 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
-    "title": "How long does a truckload spend on the conveyor?",
-    "summary": "When sizing a conveyor magnet, time how long the feeder runs. Truck arrivals can hide short periods of deep loading.",
+    "title": "Choosing an RCYD conveyor magnet for short bursts of ore",
+    "summary": "A truck ticket gives you tonnes. A conveyor magnet enquiry needs one more measurement from the plant, taken while the feeder is running.",
     "primaryTopic": "Conveyor magnet selection for intermittent feed",
     "sections": [
       {
-        "heading": "The Pardo shipment to Stock Mill",
+        "heading": "The shipment to Stock Mill",
         "level": 2,
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Inventus Mining reported on December 22 that it had finished hauling about 10,000 tonnes from Trench 1 North at Pardo to the Stock Mill near Timmins, Ontario. Processing was underway. The company expected results in January 2027."
+            "text": "Inventus Mining reported on December 22 that about 10,000 tonnes from Trench 1 North at Pardo had reached the Stock Mill near Timmins, Ontario. Processing was underway and results were expected in January 2027. The shipment total doesn’t describe the load on a particular belt."
           }
         ]
       },
       {
-        "heading": "The gap between deliveries",
+        "heading": "What happens between truck arrivals",
         "level": 2,
         "blocks": [
           {
             "type": "paragraph",
-            "text": "A truck ticket shows how much material arrived. It takes a feeder log to tell us how quickly that material passed a magnet. Consider a separate example with a 20-tonne delivery every 30 minutes."
+            "text": "Take a separate example. A truck delivers 20 tonnes every half hour. Spread across the hour, that’s 40 tonnes per hour. But the hopper empties each load onto the belt in ten minutes."
           }
         ]
       },
@@ -35,21 +35,21 @@ export const industryEditions: Article[] = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "If the hopper meters each load onto the belt in 10 minutes, the delivery average is 40 tonnes per hour. During those 10 minutes the belt carries the equivalent of 120 tonnes per hour. A hopper that feeds steadily for the full half hour would produce a different loading pattern."
+            "text": "During those ten minutes, the feed rate works out to 120 tonnes per hour. Where belt speed stays constant, the difference can show up as a much deeper bed of ore at the magnet."
           }
         ]
       },
       {
-        "heading": "The measurement we would request",
+        "heading": "Where the RCYD sits",
         "level": 2,
         "blocks": [
           {
             "type": "paragraph",
-            "text": "For an RCYD self-cleaning permanent magnet, we would ask the plant to match the feeder record to a burden-depth reading at the proposed magnet location. The hopper discharge and the belt under the magnet may be some distance apart."
+            "text": "The BZMAGNET RCYD self-cleaning permanent magnet picks up tramp iron above the conveyor and carries it away on a separate cleaning belt. For selection, we need to know how far the bottom of that load will be from the magnet."
           },
           {
             "type": "paragraph",
-            "text": "Send the belt width, speed and available clearance with that reading. A shift average can hide the very moment when the burden is deepest."
+            "text": "Send the belt width and speed, the deepest burden at the proposed mounting point and the clearance above it. A side view of that section tells us more about the space for an RCYD than a month of weigh tickets."
           }
         ]
       }
@@ -69,19 +69,19 @@ export const industryEditions: Article[] = [
       "name": "BZMAGNET Editorial Team"
     },
     "cta": {
-      "label": "View the RCYD self-cleaning permanent magnet",
+      "label": "View the RCYD conveyor magnet",
       "href": "/en/products/conveyor-magnetic-separation/rcyd-permanent-magnet-self-dumping-iron-remover-a978ccc9",
-      "text": "How deep is the load when the feeder is running?"
+      "text": "Include the peak burden depth with your belt details."
     },
     "seo": {
-      "metaTitle": "How long does a truckload spend on the conveyor?",
-      "metaDescription": "When sizing a conveyor magnet, time how long the feeder runs. Truck arrivals can hide short periods of deep loading.",
+      "metaTitle": "Choosing an RCYD conveyor magnet for short bursts of ore",
+      "metaDescription": "A truck ticket gives you tonnes. A conveyor magnet enquiry needs one more measurement from the plant, taken while the feeder is running.",
       "canonicalPath": "/en/news/industry/conveyor-magnet-batch-feed-time",
       "slug": "conveyor-magnet-batch-feed-time",
       "ogImageAssetId": "pardoBeltFeed"
     },
     "publishedAt": "2026-12-27T09:30:32+08:00",
-    "modifiedAt": "2026-12-27T09:30:32+08:00",
+    "modifiedAt": "2026-12-27T11:24:40+08:00",
     "id": "2a10ae9d-c7e4-56ed-8853-cfdff2b994dc",
     "audience": "Mineral processing engineers and conveyor designers",
     "hero": {
@@ -96,7 +96,7 @@ export const industryEditions: Article[] = [
         "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html"
       ],
       "translationReviewed": true,
-      "generationRecordId": "898315ecb41c9594d26c6d4b67b12274fb0ab8ef4d6317b9d6254932ad9908c6",
+      "generationRecordId": "c0bbc59dc180da97dff2cb5ab4dbaac46b883a5cb030977beb277f5232d4c6c7",
       "validationOutput": []
     }
   },

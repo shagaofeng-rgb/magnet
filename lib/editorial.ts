@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  pardoBeltFeed: {"src":"/editorial/conveyor-magnet-batch-feed-time.webp","alt":"A haul truck at an ore receiving hopper above a conveyor in a winter processing yard"},
   crusherConveyorSection: {"src":"/editorial/crusher-delivery-conveyor-magnet-drawing.webp","alt":"An industrial cone crusher on a transport frame beneath a conveyor"},
   premixChangeover: {"src":"/editorial/drawer-magnet-premix-product-carryover.webp","alt":"A stainless steel magnetic drawer with parallel rods and sealed premix samples"},
   driveMagnetSample: {"src":"/editorial/drum-magnet-electronic-scrap-assay.webp","alt":"Dismantled hard drives and magnet assemblies sorted into a tray on a recycling bench"},

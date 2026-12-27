@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "How long does a truckload spend on the conveyor?",
+    "summary": "When sizing a conveyor magnet, time how long the feeder runs. Truck arrivals can hide short periods of deep loading.",
+    "primaryTopic": "Conveyor magnet selection for intermittent feed",
+    "sections": [
+      {
+        "heading": "The Pardo shipment to Stock Mill",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Inventus Mining reported on December 22 that it had finished hauling about 10,000 tonnes from Trench 1 North at Pardo to the Stock Mill near Timmins, Ontario. Processing was underway. The company expected results in January 2027."
+          }
+        ]
+      },
+      {
+        "heading": "The gap between deliveries",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A truck ticket shows how much material arrived. It takes a feeder log to tell us how quickly that material passed a magnet. Consider a separate example with a 20-tonne delivery every 30 minutes."
+          }
+        ]
+      },
+      {
+        "heading": "Ten minutes of feed",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the hopper meters each load onto the belt in 10 minutes, the delivery average is 40 tonnes per hour. During those 10 minutes the belt carries the equivalent of 120 tonnes per hour. A hopper that feeds steadily for the full half hour would produce a different loading pattern."
+          }
+        ]
+      },
+      {
+        "heading": "The measurement we would request",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For an RCYD self-cleaning permanent magnet, we would ask the plant to match the feeder record to a burden-depth reading at the proposed magnet location. The hopper discharge and the belt under the magnet may be some distance apart."
+          },
+          {
+            "type": "paragraph",
+            "text": "Send the belt width, speed and available clearance with that reading. A shift average can hide the very moment when the burden is deepest."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Inventus Mining Corp.",
+        "title": "Inventus Completes Acquisition of the Historic High-Grade Golden Rose Mine and Provides Pardo Operations Update",
+        "url": "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html",
+        "publishedAt": "2026-12-22",
+        "accessedAt": "2026-12-27",
+        "relevanceNote": "Tonnage hauled and status of milling at the time of the update"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the RCYD self-cleaning permanent magnet",
+      "href": "/en/products/conveyor-magnetic-separation/rcyd-permanent-magnet-self-dumping-iron-remover-a978ccc9",
+      "text": "How deep is the load when the feeder is running?"
+    },
+    "seo": {
+      "metaTitle": "How long does a truckload spend on the conveyor?",
+      "metaDescription": "When sizing a conveyor magnet, time how long the feeder runs. Truck arrivals can hide short periods of deep loading.",
+      "canonicalPath": "/en/news/industry/conveyor-magnet-batch-feed-time",
+      "slug": "conveyor-magnet-batch-feed-time",
+      "ogImageAssetId": "pardoBeltFeed"
+    },
+    "publishedAt": "2026-12-27T09:30:32+08:00",
+    "modifiedAt": "2026-12-27T09:30:32+08:00",
+    "id": "2a10ae9d-c7e4-56ed-8853-cfdff2b994dc",
+    "audience": "Mineral processing engineers and conveyor designers",
+    "hero": {
+      "assetId": "pardoBeltFeed",
+      "alt": "A haul truck at an ore receiving hopper above a conveyor in a winter processing yard",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "conveyor-magnet-batch-feed-time",
+      "evidenceIds": [
+        "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "898315ecb41c9594d26c6d4b67b12274fb0ab8ef4d6317b9d6254932ad9908c6",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Which crusher drawing should a conveyor magnet supplier use?",
     "summary": "Ask for the approved feed conveyor drawing before releasing a magnet support for fabrication. A crusher delivery date cannot settle the mounting dimensions.",
     "primaryTopic": "Conveyor magnet support dimensions",

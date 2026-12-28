@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Which sample belongs in a wet drum test before flotation?",
+    "summary": "A bag marked “plant feed” tells the lab very little when the material passes through two magnetic stages before it reaches flotation.",
+    "primaryTopic": "Which sample belongs in a wet drum test before flotation?",
+    "sections": [
+      {
+        "heading": "A proposed change at Honghui",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A public notice dated December 16 for the Honghui iron ore plant upgrade in Shaodong, Hunan, proposed adding flotation after high-intensity magnetic separation. The existing sequence described in the notice includes grinding and two magnetic stages. The proposed change would keep the earlier stages."
+          }
+        ]
+      },
+      {
+        "heading": "Start with the stream you want to change",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a plant considering an earlier recovery step, we’d look at a BZMAGNET Wet Drum Magnetic Separator if the feed is a slurry and the target fraction responds to that drum. A sample from the grinding discharge can help assess that duty if it actually feeds the proposed location."
+          }
+        ]
+      },
+      {
+        "heading": "Take a second sample",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the concern is what reaches flotation, the material has already passed through the magnetic circuit. Test that stream separately. A good result on fresh mill discharge tells you little about the particles that remained after both stages."
+          }
+        ]
+      },
+      {
+        "heading": "Keep the sample number on the flowsheet",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Mark the feed and both outlets of the proposed drum. For each sample, record the size distribution, solids concentration and assay from the same operating period."
+          },
+          {
+            "type": "paragraph",
+            "text": "Send the marked flowsheet and say whether the aim is to recover more magnetic material or keep it out of the flotation feed. We can then discuss a trial that measures the result you need."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Honghui project notice on EIA Cloud",
+        "title": "邵东市金众矿业开发有限公司年产30万吨宏辉铁矿选矿生产线升级改造项目第一次公示",
+        "url": "https://eiacloud.com/gs/detail/1?id=61216deaIn",
+        "publishedAt": "2026-12-16",
+        "accessedAt": "2026-12-28",
+        "relevanceNote": "Proposed processing sequence at Honghui"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the Wet Drum Magnetic Separator",
+      "href": "/en/products/mineral-bulk-separation/wet-drum-magnetic-separator-709a4d83",
+      "text": "Label each sample with the stage it came from."
+    },
+    "seo": {
+      "metaTitle": "Which sample belongs in a wet drum test before flotation?",
+      "metaDescription": "A bag marked “plant feed” tells the lab very little when the material passes through two magnetic stages before it reaches flotation.",
+      "canonicalPath": "/en/news/industry/wet-drum-sample-before-flotation",
+      "slug": "wet-drum-sample-before-flotation",
+      "ogImageAssetId": "honghuiWetDrum"
+    },
+    "publishedAt": "2026-12-28T09:22:59+08:00",
+    "modifiedAt": "2026-12-28T09:22:59+08:00",
+    "id": "97ae8220-fca4-5917-a432-d8963b4bc82b",
+    "audience": "Mineral processing engineers and metallurgical laboratories",
+    "hero": {
+      "assetId": "honghuiWetDrum",
+      "alt": "Three trays of ore fines and slurry beside a small laboratory drum",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "wet-drum-sample-before-flotation",
+      "evidenceIds": [
+        "https://eiacloud.com/gs/detail/1?id=61216deaIn"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "2ac366c74186530ffa75873185229eda329b4b8219ad4ff02c24eda9fe1ec45b",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Choosing an RCYD conveyor magnet for short bursts of ore",
     "summary": "A truck ticket gives you tonnes. A conveyor magnet enquiry needs one more measurement from the plant, taken while the feeder is running.",
     "primaryTopic": "Conveyor magnet selection for intermittent feed",

@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  ingredientDrawerAccess: {"src":"/editorial/drawer-magnet-clearance-blending-room.webp","alt":"Stainless magnetic drawer with its parallel bars pulled clear of a rectangular housing"},
   honghuiWetDrum: {"src":"/editorial/wet-drum-sample-before-flotation.webp","alt":"Three trays of ore fines and slurry beside a small laboratory drum"},
   pardoBeltFeed: {"src":"/editorial/conveyor-magnet-batch-feed-time.webp","alt":"A haul truck at an ore receiving hopper above a conveyor in a winter processing yard"},
   crusherConveyorSection: {"src":"/editorial/crusher-delivery-conveyor-magnet-drawing.webp","alt":"An industrial cone crusher on a transport frame beneath a conveyor"},

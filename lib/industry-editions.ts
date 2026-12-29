@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Will the drawer magnet open once the mixer is in place?",
+    "summary": "On a layout drawing, the steel box above the mixer fits neatly under the hopper. Draw the drawer all the way out and it may end up inside the handrail.",
+    "primaryTopic": "Will the drawer magnet open once the mixer is in place?",
+    "sections": [
+      {
+        "heading": "A new ingredients site in South Carolina",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On December 8, South Carolina announced that Thymly Products had chosen Chesterfield County for its first manufacturing site outside Maryland. The ingredients producer expects operations to start in the third quarter of 2027. A new blending room gives the project team a chance to settle access before the platforms are ordered."
+          }
+        ]
+      },
+      {
+        "heading": "Show the open position",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a free-flowing dry ingredient stream where the target is ferrous contamination, we’d consider the CBS drawer magnetic filter. Its drawer has to come out far enough for the operator to inspect the bars. The housing dimensions cover only the closed position."
+          }
+        ]
+      },
+      {
+        "heading": "When a handrail gets in the way",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Suppose the operator can reach the handle but a guardrail stops the last row of bars from coming clear. A wider platform on the opposite side won’t solve that. Ask whether the housing can face the service aisle instead."
+          }
+        ]
+      },
+      {
+        "heading": "The view we need from above",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Mark the hopper outlet, the nearest upright and the edge of the walkway on a plan. Add a side view if another pipe crosses the proposed withdrawal path."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tell us which ingredient runs through that point and how often the drawer will be inspected. Ask BZMAGNET to show the full withdrawal distance on the proposed arrangement before you release the steelwork."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "South Carolina Department of Commerce",
+        "title": "Thymly Products selects Chesterfield County for first South Carolina operations | South Carolina Department of Commerce",
+        "url": "https://www.sccommerce.com/newsroom/thymly-products-selects-chesterfield-county-first-south-carolina-operations",
+        "publishedAt": "2026-12-08",
+        "accessedAt": "2026-12-29",
+        "relevanceNote": "Site selection and proposed opening date"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the CBS drawer magnetic filter",
+      "href": "/en/products/process-magnets-filters/cbs-drawer-magnetic-filter-9cf9671b",
+      "text": "Mark the withdrawal direction on the plan."
+    },
+    "seo": {
+      "metaTitle": "Will the drawer magnet open once the mixer is in place?",
+      "metaDescription": "On a layout drawing, the steel box above the mixer fits neatly under the hopper. Draw the drawer all the way out and it may end up inside the handrail.",
+      "canonicalPath": "/en/news/industry/drawer-magnet-clearance-blending-room",
+      "slug": "drawer-magnet-clearance-blending-room",
+      "ogImageAssetId": "ingredientDrawerAccess"
+    },
+    "publishedAt": "2026-12-29T10:47:12+08:00",
+    "modifiedAt": "2026-12-29T10:47:12+08:00",
+    "id": "2c5d9e41-5871-587b-8eeb-ccedef2bd475",
+    "audience": "Food ingredient plant engineers",
+    "hero": {
+      "assetId": "ingredientDrawerAccess",
+      "alt": "Stainless magnetic drawer with its parallel bars pulled clear of a rectangular housing",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "drawer-magnet-clearance-blending-room",
+      "evidenceIds": [
+        "https://www.sccommerce.com/newsroom/thymly-products-selects-chesterfield-county-first-south-carolina-operations"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "53f942064be78342fc23127ca812b19429515bcd3717ff19db73ddc4f592baba",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Which sample belongs in a wet drum test before flotation?",
     "summary": "A bag marked “plant feed” tells the lab very little when the material passes through two magnetic stages before it reaches flotation.",
     "primaryTopic": "Which sample belongs in a wet drum test before flotation?",

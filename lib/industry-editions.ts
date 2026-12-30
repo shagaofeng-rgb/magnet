@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Which packaging sample should you send for an eddy current trial?",
+    "summary": "A bag of clean cans makes for a neat demonstration. Can the separator still pick out the aluminium when it arrives mixed with bottles and flattened film?",
+    "primaryTopic": "Which packaging sample should you send for an eddy current trial?",
+    "sections": [
+      {
+        "heading": "Two collection systems, two feeds",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On 9 December, PETplanet described how STADLER plans sorting lines around local waste. Its account contrasted different collection systems and described a plant in northern Spain where a new sorting line was built alongside the working one."
+          }
+        ]
+      },
+      {
+        "heading": "Sample the transfer you intend to use",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "During a changeover like that, we’d mark the proposed separator position on both layouts. If a screen moves upstream, the material reaching the BZMAGNET eccentric eddy current separator may be a different size mix even when the same trucks unload at the gate."
+          }
+        ]
+      },
+      {
+        "heading": "Keep the awkward pieces",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Keep a sample of the old feed for comparison. Prepare the second batch to match the proposed screen cut and iron removal stage. Leave the difficult pieces of packaging in it."
+          }
+        ]
+      },
+      {
+        "heading": "Weigh both outlets",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For an aluminium recovery trial, ask how much aluminium remained in the residue as well as how much plastic followed the recovered metal. A clean-looking recovery bin alone can flatter a poor split."
+          },
+          {
+            "type": "paragraph",
+            "text": "Send the two size distributions, target metal, belt width, speed and expected throughput. With a discharge drawing we can discuss where the two streams can land and what to measure in a trial."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "PETplanet",
+        "title": "STADLER on designing plants around local conditions",
+        "url": "https://petpla.net/2026/12/09/eu-export-ban-raises-the-stakes-for-sorting-stadler-on-designing-plants-around-local-conditions/",
+        "publishedAt": "2026-12-09",
+        "accessedAt": "2026-12-30",
+        "relevanceNote": "Local collection methods and the plant changeover in Spain"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the BZMAGNET eccentric eddy current separator",
+      "href": "/en/products/recycling-metal-sorting/eccentric-eddy-current-separator-357c6bfd",
+      "text": "Include a sample of the feed after screening."
+    },
+    "seo": {
+      "metaTitle": "Which packaging sample should you send for an eddy current trial?",
+      "metaDescription": "A bag of clean cans makes for a neat demonstration. Can the separator still pick out the aluminium when it arrives mixed with bottles and flattened film?",
+      "canonicalPath": "/en/news/industry/eddy-current-trial-packaging-line-sample",
+      "slug": "eddy-current-trial-packaging-line-sample",
+      "ogImageAssetId": "packagingLineEddyTrial"
+    },
+    "publishedAt": "2026-12-30T10:34:23+08:00",
+    "modifiedAt": "2026-12-30T10:34:23+08:00",
+    "id": "201c7b26-482b-577d-bf05-c0e1cae69d75",
+    "audience": "Packaging recyclers",
+    "hero": {
+      "assetId": "packagingLineEddyTrial",
+      "alt": "A sorting conveyor carrying crushed cans and plastic packaging towards separate chutes",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "eddy-current-trial-packaging-line-sample",
+      "evidenceIds": [
+        "6eeb604877295a120af73ecc392212e8a829fc421531a14e3046dc8e34ea5c4d"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "d5a5000f228084ca86b6983e790b3e3ca9287a1e14fe98baece0c3b7dd66327f",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Will the drawer magnet open once the mixer is in place?",
     "summary": "On a layout drawing, the steel box above the mixer fits neatly under the hopper. Draw the drawer all the way out and it may end up inside the handrail.",
     "primaryTopic": "Will the drawer magnet open once the mixer is in place?",

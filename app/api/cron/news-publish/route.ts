@@ -1,13 +1,10 @@
-import { NextRequest, NextResponse } from "next/server";
-import { publishScheduledNews } from "@/lib/news-automation";
-
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
-export const maxDuration = 120;
-
-export async function GET(request: NextRequest) {
-  const secret = process.env.CRON_SECRET;
-  if (!secret || request.headers.get("authorization") !== `Bearer ${secret}`) return NextResponse.json({ success: false, error: "unauthorized" }, { status: 401 });
-  const data = await publishScheduledNews();
-  return NextResponse.json({ success: data.success, data, error: data.success ? undefined : data.reasons?.join(", ") }, { status: data.success ? 200 : 503 });
+// Built-in news jobs are retired. Editor and external publishing routes are separate.
+function retired() {
+  return Response.json(
+    { success: false, error: "news_automation_disabled" },
+    { status: 410, headers: { "Cache-Control": "no-store" } },
+  );
 }
+
+export const GET = retired;
+export const POST = retired;

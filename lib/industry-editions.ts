@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Two iron concentrates at 65% Fe need separate process data",
+    "summary": "Would you blend two concentrate samples for a magnetic separation trial if both assay at 65% total iron? We’d keep them apart.",
+    "primaryTopic": "Two iron concentrates at 65% Fe need separate process data",
+    "sections": [
+      {
+        "heading": "Separate circuits in Golmud",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A 29 December 2026 tender on Chinalco’s procurement platform describes two iron concentrates at the Niukutou M4 project in Golmud, China. It lists 259.24 and 864.77 tonnes per day, both at 65% total Fe, with separate sumps and lines for thickening and desliming."
+          }
+        ]
+      },
+      {
+        "heading": "What the buyer is pricing",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The tender calls for elutriation equipment. A CTN wet full countercurrent magnetic separator would answer a different question on a similar flowsheet. Is there a magnetic fraction worth recovering or cleaning at a particular point in the wet circuit?"
+          }
+        ]
+      },
+      {
+        "heading": "What the tonnages mean",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The larger stream is listed at more than three times the daily tonnage of the smaller one. Neither tonnage tells us the slurry volume per hour. Even the same total iron assay can represent different proportions of magnetically recoverable material."
+          }
+        ]
+      },
+      {
+        "heading": "When a combined sample makes sense",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the streams stay separate in production, we’d compare recovery and concentrate grade on each feed. A blend could hide a poor result on the smaller line. We’d prepare a weighted blend only for a point where the plant actually mixes the streams."
+          },
+          {
+            "type": "paragraph",
+            "text": "Identify the sample point on the flowsheet and give us the operating hours, solids concentration, size distribution and intended separation for each line. We can then discuss whether a CTN trial belongs there."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Chinalco procurement platform",
+        "title": "青海鸿鑫矿业有限公司青海省格尔木市牛苦头矿区M4磁异常区铁多金属矿采选工程—淘洗机采购项目（招标公告）",
+        "url": "https://zb.chinalco.com.cn/zbxx/001001/001001002/20261229/ca1a41b2-12a0-4d73-b163-812921dbd35f.html",
+        "publishedAt": "2026-12-29",
+        "accessedAt": "2026-12-31",
+        "relevanceNote": "Flow arrangement for the two iron concentrates"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the CTN wet full countercurrent magnetic separator",
+      "href": "/en/products/mineral-bulk-separation/ctn-wet-full-countercurrent-magnetic-separator-f6636b3d",
+      "text": "Identify where the sample was taken."
+    },
+    "seo": {
+      "metaTitle": "Two iron concentrates at 65% Fe need separate process data",
+      "metaDescription": "Would you blend two concentrate samples for a magnetic separation trial if both assay at 65% total iron? We’d keep them apart.",
+      "canonicalPath": "/en/news/industry/ctn-wet-drum-iron-concentrate-streams",
+      "slug": "ctn-wet-drum-iron-concentrate-streams",
+      "ogImageAssetId": "ctnIronConcentrateFlows"
+    },
+    "publishedAt": "2026-12-31T09:19:38+08:00",
+    "modifiedAt": "2026-12-31T09:19:38+08:00",
+    "id": "1fd5d62e-46e1-506f-904c-6ddd59b64285",
+    "audience": "Mineral processing engineers",
+    "hero": {
+      "assetId": "ctnIronConcentrateFlows",
+      "alt": "Two separate trays of iron concentrate samples on a bench overlooking a mineral processing plant",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "ctn-wet-drum-iron-concentrate-streams",
+      "evidenceIds": [
+        "e866805418eaa478bb90025eec3285a5ad70add0077257af3233e9d3618bbfeb"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "80912b9ec3356adfa49d85f5905c61c2364fc4af60295abbb94704d09b65335c",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Which packaging sample should you send for an eddy current trial?",
     "summary": "A bag of clean cans makes for a neat demonstration. Can the separator still pick out the aluminium when it arrives mixed with bottles and flattened film?",
     "primaryTopic": "Which packaging sample should you send for an eddy current trial?",

@@ -33,6 +33,7 @@ export type Article = {
 };
 
 export const editorialAssets = {
+  ctnIronConcentrateFlows: {"src":"/editorial/ctn-wet-drum-iron-concentrate-streams.webp","alt":"Two separate trays of iron concentrate samples on a bench overlooking a mineral processing plant"},
   packagingLineEddyTrial: {"src":"/editorial/eddy-current-trial-packaging-line-sample.webp","alt":"A sorting conveyor carrying crushed cans and plastic packaging towards separate chutes"},
   ingredientDrawerAccess: {"src":"/editorial/drawer-magnet-clearance-blending-room.webp","alt":"Stainless magnetic drawer with its parallel bars pulled clear of a rectangular housing"},
   honghuiWetDrum: {"src":"/editorial/wet-drum-sample-before-flotation.webp","alt":"Three trays of ore fines and slurry beside a small laboratory drum"},

@@ -2,17 +2,13 @@ import type { Article } from "./editorial";
 
 export type NewsAutomationMode = "external_sources" | "paused";
 
-/**
- * BZMAGNET News is fully automatic by default. Production can still be stopped
- * immediately with NEWS_AUTOMATION_MODE=paused (the legacy internal_review
- * value is also treated as paused during migration).
- */
+// Internal collection and publication are retired regardless of legacy flags.
 export function newsAutomationMode(): NewsAutomationMode {
-  return ["paused", "internal_review"].includes(process.env.NEWS_AUTOMATION_MODE || "") ? "paused" : "external_sources";
+  return "paused";
 }
 
-export function automaticNewsPublishingEnabled() {
-  return newsAutomationMode() === "external_sources" && process.env.NEWS_AUTO_PUBLISH !== "false";
+export function automaticNewsPublishingEnabled(): boolean {
+  return false;
 }
 
 /** One source of truth for News automation. Blog is deliberately absent. */

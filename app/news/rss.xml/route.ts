@@ -1,6 +1,6 @@
 import { articlePath } from "@/lib/editorial";
 import { origin } from "@/lib/i18n";
-import { listPublishedNews } from "@/lib/news-store";
+import { publishedNewsArticles } from "@/lib/news-public";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -9,7 +9,7 @@ export const revalidate = 0;
 const xml = (value: string) => value.replace(/&/gu, "&amp;").replace(/</gu, "&lt;").replace(/>/gu, "&gt;").replace(/"/gu, "&quot;").replace(/'/gu, "&apos;");
 
 export async function GET() {
-  const articles = (await listPublishedNews("en"))
+  const articles = (await publishedNewsArticles("en"))
     .filter((article) => Boolean(article.publishedAt) && (article.contentType === "industry_news" || article.contentType === "company_news"))
     .slice(0, 50);
   const items = articles.map((article) => {

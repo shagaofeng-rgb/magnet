@@ -5,6 +5,105 @@ export const industryEditions: Article[] = [
     "locale": "en",
     "contentType": "industry_news",
     "status": "published",
+    "title": "Which feed should a CTS wet drum trial use after a screen change?",
+    "summary": "A different screen opening can change the solids load reaching a wet drum. Take a new sample at the separator feed before pricing a larger machine.",
+    "primaryTopic": "Which feed should a CTS wet drum trial use after a screen change?",
+    "sections": [
+      {
+        "heading": "The screen change at Dashihe",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Shougang reported on 25 December 2026 that wet preconcentration was in operation at Dashihe iron mine in China. The team progressively changed lower-deck panels to 3 × 7 mm openings to redistribute the load and reduce the risk of overloading downstream equipment."
+          }
+        ]
+      },
+      {
+        "heading": "Where the old sample falls short",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A sample from the crusher stockpile still contains material that the screen may divert. It can give a misleading picture of the particles reaching the drum. A change in spray water can also alter slurry density even if the dry feed rate holds steady."
+          }
+        ]
+      },
+      {
+        "heading": "A wet feed trial",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For our CTS wet co-current magnetic separator, we’d start at the proposed wet feed point. The co-current arrangement is one option to test on that slurry. The screen aperture alone can’t establish a suitable drum size or a recovery figure."
+          }
+        ]
+      },
+      {
+        "heading": "A useful pair of samples",
+        "level": 2,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Keep a normal shift and a heavy feed period separate. For each, record dry tonnes per hour, slurry flow, solids concentration and the size distribution. Note which panels were in service."
+          },
+          {
+            "type": "paragraph",
+            "text": "Send those results with the required concentrate grade and allowable loss to tails. We can discuss a CTS trial against both conditions before you allow space for another drum."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "publisher": "Shougang Group",
+        "title": "​创新破局 创优提效——首钢矿业原矿湿式预选项目建成投产纪实-首钢集团",
+        "url": "https://www.shougang.com.cn/m1/sgyw/20261225/15503.html",
+        "publishedAt": "2026-12-25",
+        "accessedAt": "2027-01-02",
+        "relevanceNote": "Screen panel changes and load distribution at Dashihe"
+      }
+    ],
+    "author": {
+      "name": "BZMAGNET Editorial Team"
+    },
+    "cta": {
+      "label": "View the CTS wet co-current magnetic separator",
+      "href": "/en/products/mineral-bulk-separation/cts-wet-co-current-magnetic-separator-73b7a041",
+      "text": "Identify where the sample was taken."
+    },
+    "seo": {
+      "metaTitle": "Which feed should a CTS wet drum trial use after a screen change?",
+      "metaDescription": "A different screen opening can change the solids load reaching a wet drum. Take a new sample at the separator feed before pricing a larger machine.",
+      "canonicalPath": "/en/news/industry/cts-wet-drum-feed-after-screen-change",
+      "slug": "cts-wet-drum-feed-after-screen-change",
+      "ogImageAssetId": "ctsWetScreenSamples"
+    },
+    "publishedAt": "2027-01-02T10:02:40+08:00",
+    "modifiedAt": "2027-01-02T10:02:40+08:00",
+    "id": "a73e40f9-79c4-5d89-8627-aaeed23d0cc9",
+    "audience": "Mineral processing engineers",
+    "hero": {
+      "assetId": "ctsWetScreenSamples",
+      "alt": "Coarse ore and fine wet material in separate pans beside a covered screening line",
+      "caption": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product."
+    },
+    "related": [],
+    "internal": {
+      "topicBriefId": "cts-wet-drum-feed-after-screen-change",
+      "evidenceIds": [
+        "1b2281e46cba7f1fee330fab7fd579718b9412842fd18259214d75a0225e1d29"
+      ],
+      "translationReviewed": true,
+      "generationRecordId": "f1b4cf6d91d77d482d8161341675a535ad32f82672fb27ad72d755a621139683",
+      "validationOutput": []
+    }
+  },
+  {
+    "locale": "en",
+    "contentType": "industry_news",
+    "status": "published",
     "title": "Two iron concentrates at 65% Fe need separate process data",
     "summary": "Would you blend two concentrate samples for a magnetic separation trial if both assay at 65% total iron? We’d keep them apart.",
     "primaryTopic": "Two iron concentrates at 65% Fe need separate process data",
